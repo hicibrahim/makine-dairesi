@@ -1,6 +1,6 @@
 name: Taslak PR
 
-# Haftalık taslak `taslak/...` dalına gönderilince otomatik Pull Request açar.
+# Günlük taslak `taslak/...` dalına gönderilince otomatik Pull Request açar.
 # Onay = PR'ı merge etmek. Merge edilince site güncellenir.
 on:
   push:
@@ -24,6 +24,6 @@ jobs:
         run: |
           if [ -z "$(gh pr list --head "$DAL" --state open --json number --jq '.[0].number')" ]; then
             gh pr create --base main --head "$DAL" \
-              --title "Haftalık içerik taslağı (${DAL#taslak/})" \
-              --body "Otomatik hazırlanan haftalık haberler (data/haberler.json) ve podcast bölüm metni. Kaynak linklerini ve özetleri kontrol edin; uygunsa merge ederek onaylayın."
+              --title "Günlük içerik taslağı (${DAL#taslak/})" \
+              --body "Otomatik hazırlanan günlük haberler (data/haberler.json), arşiv ve podcast brief metni. Kaynak linklerini ve özetleri kontrol edin; uygunsa merge ederek onaylayın."
           fi

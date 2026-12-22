@@ -1,9 +1,7 @@
 name: Haber topla
 
 on:
-  schedule:
-    # Pazartesi, Salı, Çarşamba 06:00 UTC (Türkiye saatiyle 09:00)
-    - cron: "0 6 * * 1,2,3"
+  # Zamanlama kaldırıldı: günlük 08:00 (İstanbul) hazırlığı Claude zamanlanmış görevinde yapılır.
   workflow_dispatch: {}
 
 permissions:
@@ -42,6 +40,6 @@ jobs:
           git push --force origin otomatik/haberler
           if [ -z "$(gh pr list --head otomatik/haberler --state open --json number --jq '.[0].number')" ]; then
             gh pr create --base main --head otomatik/haberler \
-              --title "Haftalık haber taslağı" \
+              --title "Haber adayları taslağı" \
               --body "Otomatik toplanan haberler. Merge etmeden önce başlık/özet/kategorileri ve kaynak linklerini kontrol edin; gerekirse data/haberler.json dosyasını bu PR içinde düzenleyin."
           fi

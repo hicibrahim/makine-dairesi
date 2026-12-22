@@ -13,7 +13,7 @@
     return;
   }
 
-  el("week").textContent = veri.haftaEtiketi || "";
+  el("week").textContent = veri.gunEtiketi || "";
   el("theme").textContent = veri.temaCumlesi || "";
 
   const say = { olumlu: 0, gelisme: 0, olumsuz: 0 };
@@ -81,7 +81,7 @@
     say[k] = liste.length;
 
     if (!liste.length) {
-      kap.innerHTML = '<p class="empty">Bu hafta bu başlıkta haber yok.</p>';
+      kap.innerHTML = '<p class="empty">Bugün bu başlıkta haber yok.</p>';
       return;
     }
 

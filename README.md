@@ -1,6 +1,6 @@
 # Yapay Zeka Nabzı
 
-Yapay zekada olumlu, olumsuz ve gelişmeleri tek ekranda gösteren site + haftalık Türkçe podcast.
+Yapay zekada olumlu, olumsuz ve gelişmeleri tek ekranda gösteren site + Türkçe podcast (**Makine Dairesi: Yapay Zekada Bugün**).
 
 ## Yerelde çalıştır
 ```bash
@@ -9,24 +9,24 @@ python3 -m http.server 8000
 ```
 
 ## Otomasyon nasıl çalışır
-1. Pzt–Çar sabahı Actions, `scripts/kaynaklar.json` içindeki akışlardan son 7 günün yapay zeka haberlerini çeker → `data/adaylar.json`.
-2. `ANTHROPIC_API_KEY` varsa Claude adaylardan seçim yapar, kategori verir, Türkçe özet yazar → `data/haberler.json` (kategori başına en çok 3).
-3. Değişiklikler `otomatik/haberler` dalında tek bir Pull Request olarak açılır. **Merge etmeden önce kontrol edilir**; merge edilince site güncellenir.
-4. Elle çalıştırmak için: GitHub → Actions → "Haber topla" → Run workflow.
+Her sabah **08:00 (İstanbul)** Claude masaüstü uygulamasındaki zamanlanmış görev (`yzn-gunluk-guncelleme`) çalışır:
+1. Önceki günün haberlerini `data/arsiv/GGGG-AA-GG.json` olarak arşive alır, `data/arsiv/index.json` yenilenir (`python3 -I scripts/haber_topla.py --arsivle`). Site altındaki **Arşiv** bağlantısı (`arsiv.html`) bu günleri gösterir.
+2. `scripts/kaynaklar.json` akışlarını ve web aramasını tarar, 9 haber seçer (kategori başına 3), tüm linkleri açıp doğrular. Arşivdeki haberler tekrar seçilmez.
+3. `data/haberler.json` (tek kaynak) güncellenir; Salı–Cuma ise günlük brief metni `podcast/gunluk/GGGG-AA-GG.md` yazılır.
+4. Hepsi `taslak/GGGG-AA-GG` dalına gider; GitHub'a push edilince `taslak-pr.yml` Pull Request açar. **Onay = PR'ı merge etmek**; merge edilince site yenilenir. Uygulama açık ve bilgisayar uyanık olmalı.
 
-Yerelde deneme: `python3 scripts/haber_topla.py --llm-yok`
-
-### Haftalık hazırlık (Çarşamba, otomatik)
-Claude masaüstü uygulamasındaki zamanlanmış görev (`yzn-haftalik-hazirlik`) her Çarşamba 09:00'da: adayları yeniler, 9 haberi (kategori başına 3) seçer (linkler doğrulanır), `data/haberler.json` ve `podcast/bolum-NN.md` dosyalarını hazırlar, `taslak/YYYY-MM-DD` dalına koyar. Dal GitHub'a gidince `taslak-pr.yml` otomatik Pull Request açar. **Onay = PR'ı merge etmek.** Uygulama açık ve bilgisayar uyanık olmalı.
+Elle çalıştırma: `python3 -I scripts/haber_topla.py --llm-yok` (adaylar), `--arsivle` (arşive al), `--arsiv-urller` (arşivdeki linkler).
+`ANTHROPIC_API_KEY` tanımlıysa betik seçim/özeti kendisi de yapabilir (şu an kullanılmıyor).
 
 ## Yapı
 - `index.html`, `assets/` — site (saf HTML/CSS/JS)
 - `data/haberler.json` — haber verisi (tek kaynak; site ve podcast buradan beslenir)
-- `podcast/` — kaynaklar, bölüm şablonu, haftalık düzen
+- `arsiv.html`, `assets/arsiv.js`, `data/arsiv/` — gün gün haber arşivi
+- `podcast/` — künye ve yayın düzeni, günlük brief ve konuklu bölüm şablonları, `gunluk/` ve `konuklu/` metinleri, kaynaklar
 - `metodoloji.html` — sınıflandırma ölçütleri
 
 ## Ritim
-Pzt–Çar site güncellenir · Per bölüm yayınlanır · Pzt sabah bülten.
+Site her sabah 08:00'de yenilenir · Pzt 12.00 konuklu bölüm (25–30 dk) · Sal–Cum 12.00 günlük brief (~5 dk).
 
 ## Yapılacaklar
 ### Faz 1 — MVP (şimdi)
@@ -40,17 +40,16 @@ Pzt–Çar site güncellenir · Per bölüm yayınlanır · Pzt sabah bülten.
 ### Faz 2 — Otomasyon
 - [x] RSS adresleri doğrulandı (`scripts/kaynaklar.json`, 16 kaynak)
 - [x] Haber çekme + Claude ile sınıflama/özet betiği (`scripts/haber_topla.py`)
-- [x] GitHub Actions akışı (`.github/workflows/haber-topla.yml`): Pzt–Çar 09:00 (TR) → PR
-- [x] Yeni haftada eski veri `data/arsiv/` altına arşivlenir
+- [x] GitHub Actions akışı (`.github/workflows/haber-topla.yml`): artık yalnızca elle (workflow_dispatch); otomasyon zamanlanmış görevde
+- [x] Her sabah önceki gün `data/arsiv/` altına arşivlenir; sitede Arşiv sayfası
 - [ ] **Sen:** repo ayarında Actions'ın PR açmasına izin ver (aşağıya bak)
 - [ ] **Sen (isteğe bağlı):** `ANTHROPIC_API_KEY` sırrını ekle (yoksa sadece aday listesi gelir)
-- [ ] Hafta seçici (arşivden eski haftaları gösterme)
-- [ ] Bölüm metnini JSON'dan otomatik üretme
+- [x] Günlük brief metni her sabah otomatik hazırlanır
 
 ### Faz 3 — Podcast
 - [ ] **Sen:** Spotify for Creators hesabı, kapak görseli (3000×3000)
 - [ ] Pilot bölüm 1–3
-- [ ] Sitede "Bu haftanın bölümü" oynatıcısı
+- [ ] Sitede "Günün bölümü" oynatıcısı
 
 ### Faz 4 — Cila
 - [ ] Favicon, sosyal paylaşım görseli (OG image)

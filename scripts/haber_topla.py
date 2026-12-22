@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Yapay Zeka Nabzı: haber toplama ve (isteğe bağlı) sınıflama/özet.
 
-1) kaynaklar.json içindeki RSS/Atom akışlarını çeker, son 7 günün yapay zeka haberlerini süzer
+1) kaynaklar.json içindeki RSS/Atom akışlarını çeker, son 3 günün yapay zeka haberlerini süzer
    ve data/adaylar.json dosyasına yazar.
 2) ANTHROPIC_API_KEY tanımlıysa adaylardan seçim yapıp Türkçe özet çıkarır ve data/haberler.json'a
    ekler (PR olarak insan onayına gider). Anahtar yoksa sadece adaylar yazılır.
@@ -26,7 +26,8 @@ ADAY_DOSYASI = KOK / "data" / "adaylar.json"
 HABER_DOSYASI = KOK / "data" / "haberler.json"
 ARSIV_DIZINI = KOK / "data" / "arsiv"
 
-GUN_SAYISI = 7
+GUN_SAYISI = 3
+ISTANBUL = timezone(timedelta(hours=3))  # İstanbul: UTC+3, yaz saati uygulaması yok
 EN_FAZLA_ADAY = 40
 KATEGORI_BASINA_EN_FAZLA = 3
 KATEGORILER = ("olumlu", "olumsuz", "gelisme")
@@ -133,19 +134,55 @@ def adaylari_topla():
     return benzersiz, hatalar
 
 
-def hafta_basi(bugun):
-    return bugun - timedelta(days=bugun.weekday())
+def bugun_istanbul():
+    return datetime.now(ISTANBUL).date()
 
 
-def hafta_etiketi(pzt):
-    paz = pzt + timedelta(days=6)
-    if pzt.month == paz.month:
-        return f"{pzt.day}–{paz.day} {AYLAR[paz.month - 1]} {paz.year}"
-    return f"{pzt.day} {AYLAR[pzt.month - 1]}–{paz.day} {AYLAR[paz.month - 1]} {paz.year}"
+def gun_etiketi(d):
+    return f"{d.day} {AYLAR[d.month - 1]} {d.year}"
+
+
+def arsiv_indeksi_yenile():
+    """data/arsiv/*.json dosyalarından data/arsiv/index.json özetini (yeniden eskiye) üretir."""
+    ARSIV_DIZINI.mkdir(parents=True, exist_ok=True)
+    gunler = []
+    for f in sorted(ARSIV_DIZINI.glob("????-??-??.json"), reverse=True):
+        v = json.loads(f.read_text(encoding="utf-8"))
+        gunler.append({"gun": f.stem, "etiket": v.get("gunEtiketi") or gun_etiketi(date.fromisoformat(f.stem)),
+                       "tema": v.get("temaCumlesi", ""), "haberSayisi": len(v.get("haberler", []))})
+    (ARSIV_DIZINI / "index.json").write_text(
+        json.dumps({"gunler": gunler}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return gunler
+
+
+def eskiyi_arsivle(bugun):
+    """haberler.json bugüne ait değilse (gun < bugün) data/arsiv/<gun>.json olarak saklar.
+    Dosyanın kendisine dokunmaz (yenisi yazılırken üzerine yazılır). Arşivlenen günü döndürür."""
+    if not HABER_DOSYASI.exists():
+        arsiv_indeksi_yenile()
+        return None
+    veri = json.loads(HABER_DOSYASI.read_text(encoding="utf-8"))
+    gun = veri.get("gun")
+    arsivlenen = None
+    if gun and veri.get("haberler") and gun < bugun.isoformat():
+        ARSIV_DIZINI.mkdir(parents=True, exist_ok=True)
+        (ARSIV_DIZINI / f"{gun}.json").write_text(
+            json.dumps(veri, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        arsivlenen = gun
+    arsiv_indeksi_yenile()
+    return arsivlenen
+
+
+def arsivdeki_urller():
+    urller = set()
+    for f in ARSIV_DIZINI.glob("????-??-??.json"):
+        for h in json.loads(f.read_text(encoding="utf-8")).get("haberler", []):
+            urller.add(h["url"])
+    return urller
 
 
 ISTEM = """Sen "Yapay Zeka Nabzı" adlı Türkçe haber sitesinin editör asistanısın.
-Aşağıdaki aday haberlerden bu hafta için en önemlilerini seç ve her birine kategori ver.
+Aşağıdaki aday haberlerden bugün için en önemlilerini seç ve her birine kategori ver.
 
 Kategoriler:
 - olumlu: insanlara/bilime/topluma somut fayda (tıbbi başarı, erişilebilirlik, verimlilik, açık araştırma)
@@ -195,21 +232,17 @@ def claude_cagir(adaylar):
 
 
 def haberlere_ekle(adaylar, secim, bugun):
-    pzt = hafta_basi(bugun)
     if HABER_DOSYASI.exists():
         veri = json.loads(HABER_DOSYASI.read_text(encoding="utf-8"))
     else:
         veri = {"haberler": []}
 
-    if veri.get("hafta") != pzt.isoformat():  # yeni hafta: eskiyi arşivle
-        if veri.get("hafta") and veri.get("haberler"):
-            ARSIV_DIZINI.mkdir(parents=True, exist_ok=True)
-            (ARSIV_DIZINI / f"{veri['hafta']}.json").write_text(
-                json.dumps(veri, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        veri = {"hafta": pzt.isoformat(), "haftaEtiketi": hafta_etiketi(pzt),
+    if veri.get("gun") != bugun.isoformat():  # yeni gün: eskiyi arşivle, temiz başla
+        eskiyi_arsivle(bugun)
+        veri = {"gun": bugun.isoformat(), "gunEtiketi": gun_etiketi(bugun),
                 "temaCumlesi": "", "haberler": []}
 
-    var_olan = {h["url"] for h in veri["haberler"]}
+    var_olan = {h["url"] for h in veri["haberler"]} | arsivdeki_urller()
     sayac = {k: sum(1 for h in veri["haberler"] if h["kategori"] == k) for k in KATEGORILER}
     kimlik = {a["id"]: a for a in adaylar}
     eklenen = 0
@@ -242,7 +275,18 @@ def haberlere_ekle(adaylar, secim, bugun):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--llm-yok", action="store_true", help="sadece adayları yaz")
+    ap.add_argument("--arsivle", action="store_true",
+                    help="haber toplamadan önceki günün haberlerini data/arsiv/ altına al ve indeksi yenile")
+    ap.add_argument("--arsiv-urller", action="store_true", help="arşivdeki tüm haber URL'lerini yazdır (tekrar önleme)")
     args = ap.parse_args()
+
+    if args.arsiv_urller:
+        print("\n".join(sorted(arsivdeki_urller())))
+        return 0
+    if args.arsivle:
+        g = eskiyi_arsivle(bugun_istanbul())
+        print(f"Arşivlendi: {g}" if g else "Arşivlenecek eski gün yok (veri bugüne ait ya da boş).")
+        return 0
 
     adaylar, hatalar = adaylari_topla()
     ADAY_DOSYASI.write_text(json.dumps(
@@ -260,7 +304,7 @@ def main():
         return 0
 
     secim = claude_cagir(adaylar)
-    n = haberlere_ekle(adaylar, secim, date.today())
+    n = haberlere_ekle(adaylar, secim, bugun_istanbul())
     print(f"{n} haber data/haberler.json dosyasına eklendi.")
     return 0
 
