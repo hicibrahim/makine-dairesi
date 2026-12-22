@@ -1,71 +1,61 @@
 {
-  "_not": "Bu dosyadaki haberler ÖRNEKTİR (yer tutucu). Gerçek haberlerle değiştirilecek. Şema: kategori = olumlu | olumsuz | gelisme",
   "hafta": "2026-12-21",
-  "haftaEtiketi": "21 Aralık haftası",
-  "temaCumlesi": "ÖRNEK: Bu haftanın tek cümlelik teması buraya gelir.",
+  "haftaEtiketi": "11–22 Aralık 2026",
+  "temaCumlesi": "Yapay zeka sağlıkta umut veriyor, ama güvenlik davaları ve siber saldırılar büyürken sektör düzenlemeyi kendisi de konuşmaya başladı.",
   "haberler": [
     {
-      "id": "ornek-1",
+      "id": "2026-12-olumlu-1",
       "kategori": "olumlu",
-      "baslik": "ÖRNEK: Olumlu haber başlığı",
-      "ozet": "Haberin 2–3 cümlelik kendi özetimiz. Neden önemli olduğunu söyler.",
-      "kaynak": "Kaynak Adı",
-      "url": "https://example.com/1",
-      "tarih": "2026-12-22"
+      "baslik": "Yapay zeka, konuşma kalıplarından Alzheimer'ın erken belirtilerini yakalamaya çalışıyor",
+      "ozet": "Araştırmacılar, günlük konuşmadaki ince ipuçlarını analiz eden bir yapay zeka yaklaşımı geliştirdi. Amaç, demansı geleneksel testlerden yıllar önce fark etmek. Çalışma erken aşamada; klinik kullanım için daha fazla doğrulama gerekiyor.",
+      "kaynak": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "tarih": "2026-12-15"
     },
     {
-      "id": "ornek-2",
+      "id": "2026-12-olumlu-2",
       "kategori": "olumlu",
-      "baslik": "ÖRNEK: İkinci olumlu haber",
-      "ozet": "Kısa, sade ve abartısız bir özet.",
-      "kaynak": "Kaynak Adı",
-      "url": "https://example.com/2",
-      "tarih": "2026-12-21"
+      "baslik": "Sağlıkta yapay zeka ağırlığı ilaç keşfinden erken teşhise kayıyor",
+      "ozet": "Anadolu Ajansı'nın aktardığına göre sağlık sektörü yapay zekayı yalnızca yeni ilaç aramada değil, hastalıkları erken yakalamada da kullanıyor. Sektör temsilcileri, yapay zeka destekli molekül keşiflerinin hızlandığını söylüyor.",
+      "kaynak": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/en/health/ai-accelerates-healthcare-shift-from-drug-discovery-to-early-diagnosis/4155748",
+      "tarih": "2026-12-12"
     },
     {
-      "id": "ornek-3",
+      "id": "2026-12-olumsuz-1",
       "kategori": "olumsuz",
-      "baslik": "ÖRNEK: Olumsuz haber başlığı",
-      "ozet": "Kim etkileniyor, risk ne? Sakin bir dille yazılır.",
-      "kaynak": "Kaynak Adı",
-      "url": "https://example.com/3",
-      "tarih": "2026-12-22"
+      "baslik": "Dört eyalet, yapay zeka şirketlerini güvenlik önlemleri için dava etti",
+      "ozet": "Rhode Island, Kentucky, New Hampshire ve New Mexico başsavcıları; OpenAI, Meta, Anthropic, Google ve bazı Çinli şirketleri 'yüksek riskli' modeller yayınlanmadan önce bağımsız güvenlik değerlendirmesi yapılması için dava etti. Dilekçede, çalışanların sessizliğe zorlanmasını engelleyen kurallar da isteniyor. İddialar şirketler tarafından tartışılıyor.",
+      "kaynak": "NPR",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+      "tarih": "2026-12-16"
     },
     {
-      "id": "ornek-4",
+      "id": "2026-12-olumsuz-2",
       "kategori": "olumsuz",
-      "baslik": "ÖRNEK: İkinci olumsuz haber",
-      "ozet": "Ne oldu, neden endişe verici, ne yapılabilir.",
-      "kaynak": "Kaynak Adı",
-      "url": "https://example.com/4",
-      "tarih": "2026-12-20"
+      "baslik": "ABD'de işsizlik ödeneği sistemlerine yönelik siber saldırı dalgası",
+      "ozet": "Fortune'a göre en az 17 eyaletin işsizlik sistemi saldırıya uğradı ve bazıları çevrimiçi portallarını kapattı. Saldırılarda yapay zeka destekli araçların rolü tartışılıyor; her olayda yapay zeka kullanıldığı kesin değil.",
+      "kaynak": "Fortune",
+      "url": "https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/",
+      "tarih": "2026-12-12"
     },
     {
-      "id": "ornek-5",
+      "id": "2026-12-gelisme-1",
       "kategori": "gelisme",
-      "baslik": "ÖRNEK: Gelişme başlığı",
-      "ozet": "Ne iyi ne kötü; izlemeye değer bir gelişme.",
-      "kaynak": "Kaynak Adı",
-      "url": "https://example.com/5",
-      "tarih": "2026-12-22"
+      "baslik": "OpenAI, GPT-6.3 Astra'yı çıkardı",
+      "ozet": "Yeni model ses ve videoyu doğrudan işleyebiliyor. Uzun görevlerde çalışmayı sürdüren 'persistent' mod getiriyor. Plus, Pro ve Business kullanıcılarına önceki sürüme göre üç kat kullanım hakkı veriliyor. Karşılaştırma sonuçlarını şirket kendisi açıklıyor, bağımsız doğrulama bekleniyor.",
+      "kaynak": "OpenAI (resmî duyuru)",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "tarih": "2026-12-11"
     },
     {
-      "id": "ornek-6",
+      "id": "2026-12-gelisme-2",
       "kategori": "gelisme",
-      "baslik": "ÖRNEK: İkinci gelişme",
-      "ozet": "Önümüzdeki hafta takip edilecek konu.",
-      "kaynak": "Kaynak Adı",
-      "url": "https://example.com/6",
-      "tarih": "2026-12-21"
-    },
-    {
-      "id": "ornek-7",
-      "kategori": "gelisme",
-      "baslik": "ÖRNEK: Üçüncü gelişme",
-      "ozet": "Model, araç veya regülasyon kaynaklı bir değişiklik.",
-      "kaynak": "Kaynak Adı",
-      "url": "https://example.com/7",
-      "tarih": "2026-12-19"
+      "baslik": "OpenAI yöneticileri Washington'da yeni bir federal yapay zeka kurumu önerdi",
+      "ozet": "Sam Altman ve Greg Brockman, en güçlü yapay zeka sistemlerini denetleyecek bir federal kurum ve uluslararası bir yapı önerdi. Senatör Warner'ın şüpheci olduğu, Beyaz Saray'ın 'aşırı düzenleme' girişimlerini reddettiği bildiriliyor. Öneri henüz bütçe ve takvimle birlikte sunulmadı.",
+      "kaynak": "Boston Globe",
+      "url": "https://www.bostonglobe.com/2026/12/15/business/openai-leaders-push-new-federal-agency-regulate-ai-tech/",
+      "tarih": "2026-12-15"
     }
   ]
 }
