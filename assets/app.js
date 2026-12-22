@@ -1,7 +1,9 @@
 (async function () {
   const KATEGORILER = ["olumlu", "gelisme", "olumsuz"];
   const el = (id) => document.getElementById(id);
-  const PEEK = 16; // px, css'teki --peek ile aynı
+  const PEEK = 14;      // px, css'teki --peek ile aynı
+  const GECIS_MS = 600; // kart geçiş süresi (css ile uyumlu)
+  const FS_MIN = 13, FS_MAX = 30;
 
   let veri;
   try {
@@ -15,6 +17,7 @@
   el("theme").textContent = veri.temaCumlesi || "";
 
   const say = { olumlu: 0, gelisme: 0, olumsuz: 0 };
+  const tumKartlar = [];
 
   function kartYap(h) {
     const kart = document.createElement("article");
@@ -52,6 +55,22 @@
     return kart;
   }
 
+  // Yazıyı karta tam sığacak en büyük boyuta getirir (kartta boşluk kalmaz, taşma olmaz)
+  function sigdir(kart) {
+    kart.classList.remove("scroll");
+    const uyar = (v) => {
+      kart.style.setProperty("--fs", v + "px");
+      return kart.scrollHeight <= kart.clientHeight + 1;
+    };
+    if (!uyar(FS_MIN)) { kart.classList.add("scroll"); return; }
+    let lo = FS_MIN, hi = FS_MAX;
+    while (hi - lo > 0.25) {
+      const mid = (lo + hi) / 2;
+      if (uyar(mid)) lo = mid; else hi = mid;
+    }
+    kart.style.setProperty("--fs", lo + "px");
+  }
+
   function desteKur(k) {
     const kap = el("c-" + k);
     const nav = el("n-" + k);
@@ -66,88 +85,133 @@
       return;
     }
 
+    const n = liste.length;
     const kartlar = liste.map(kartYap);
     kap.append(...kartlar);
+    kap.style.setProperty("--pad", PEEK * (Math.min(n, 3) - 1) + "px");
+    tumKartlar.push(...kartlar);
 
     const geri = document.createElement("button");
     geri.type = "button";
-    geri.textContent = "↑ Önceki";
+    geri.textContent = "↓ Önceki";
     const sayac = document.createElement("span");
     const ileri = document.createElement("button");
     ileri.type = "button";
-    ileri.textContent = "Sıradaki ↓";
+    ileri.textContent = "Sıradaki ↑";
     nav.append(geri, sayac, ileri);
+    if (n < 2) { geri.disabled = true; ileri.disabled = true; }
 
-    let idx = 0;
-    function ciz() {
-      kartlar.forEach((kart, i) => {
-        const rel = i - idx;
-        kart.classList.toggle("gone", rel < 0);
-        kart.classList.toggle("top", rel === 0);
-        kart.classList.toggle("behind", rel > 0);
-        kart.classList.toggle("far", rel > 2);
-        if (rel >= 0) {
-          const r = Math.min(rel, 3);
-          kart.style.setProperty("--y", r * PEEK + "px");
-          kart.style.setProperty("--sc", String(1 - r * 0.04));
-          kart.style.opacity = rel > 2 ? 0 : 1 - r * 0.2;
-        } else {
-          kart.style.removeProperty("--y");
-          kart.style.removeProperty("--sc");
-          kart.style.opacity = "";
-        }
-        kart.style.zIndex = String(kartlar.length - i);
-        kart.setAttribute("aria-hidden", rel === 0 ? "false" : "true");
-        kart.inert = rel !== 0;
-      });
-      sayac.textContent = idx + 1 + " / " + kartlar.length;
-      geri.disabled = idx === 0;
-      ileri.disabled = idx === kartlar.length - 1;
+    // order[0] = en üstteki kart; döngüde en üstteki gidip arkaya geçer
+    let order = kartlar.slice();
+    let pos = 0;
+    let kilit = false;
+
+    function yerlestir(kart, rel) {
+      const r = Math.min(rel, 3);
+      kart.classList.remove("gone");
+      kart.classList.toggle("top", rel === 0);
+      kart.classList.toggle("behind", rel > 0);
+      kart.classList.toggle("far", rel > 2);
+      kart.style.setProperty("--y", r * PEEK + "px");
+      kart.style.setProperty("--sc", String(1 - r * 0.035));
+      kart.style.opacity = rel > 2 ? 0 : String(1 - r * 0.15);
+      kart.style.zIndex = String(n - rel);
+      kart.setAttribute("aria-hidden", rel === 0 ? "false" : "true");
+      kart.inert = rel !== 0;
+    }
+    function sayaciYaz() { sayac.textContent = pos + 1 + " / " + n; }
+    function ciz() { order.forEach((kart, i) => yerlestir(kart, i)); sayaciYaz(); }
+
+    function ileriGit() {
+      if (n < 2 || kilit) return;
+      kilit = true;
+      const cikan = order.shift();
+      cikan.classList.add("gone");
+      cikan.classList.remove("top");
+      cikan.inert = true;
+      cikan.style.opacity = "0";
+      cikan.style.zIndex = String(n + 1);
+      order.forEach((kart, i) => yerlestir(kart, i));
+      pos = (pos + 1) % n;
+      sayaciYaz();
+      setTimeout(() => {
+        // çıkan kart animasyonsuz olarak yığının arkasına geçer
+        cikan.classList.add("notrans");
+        order.push(cikan);
+        yerlestir(cikan, n - 1);
+        void cikan.offsetWidth;
+        cikan.classList.remove("notrans");
+        kilit = false;
+      }, GECIS_MS);
     }
 
-    let sonAdim = 0;
-    function git(yon) {
-      const yeni = Math.max(0, Math.min(kartlar.length - 1, idx + yon));
-      if (yeni === idx) return;
-      idx = yeni;
-      sonAdim = Date.now();
-      ciz();
+    function geriGit() {
+      if (n < 2 || kilit) return;
+      kilit = true;
+      const gelen = order.pop();
+      gelen.classList.add("notrans", "gone");
+      gelen.style.opacity = "0";
+      gelen.style.zIndex = String(n + 1);
+      void gelen.offsetWidth;
+      gelen.classList.remove("notrans");
+      order.unshift(gelen);
+      order.forEach((kart, i) => yerlestir(kart, i));
+      pos = (pos - 1 + n) % n;
+      sayaciYaz();
+      setTimeout(() => { kilit = false; }, GECIS_MS);
     }
-    geri.onclick = () => git(-1);
-    ileri.onclick = () => git(1);
+    geri.onclick = geriGit;
+    ileri.onclick = ileriGit;
 
-    // Fare tekeri / dokunmatik yüzey: aşağı kaydırma = içerik yukarı gider, sıradaki kart gelir
-    let sonOlay = 0, tuketildi = false;
+    // Fare tekeri / dokunmatik yüzey: her hareket sıradaki kartı getirir (sonsuz döngü)
+    let sonOlay = 0, sonDelta = 0, sonAdim = 0;
     band.addEventListener("wheel", (e) => {
       e.preventDefault();
+      if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
       const simdi = Date.now();
-      if (simdi - sonOlay > 180) tuketildi = false; // yeni hareket başladı
+      const d = Math.abs(e.deltaY);
+      const aralik = simdi - sonOlay;
+      const artiyor = d >= sonDelta * 0.98; // sönümlenen ivme (inertia) olaylarını eler
       sonOlay = simdi;
-      if (tuketildi || simdi - sonAdim < 450 || Math.abs(e.deltaY) < 4) return;
-      tuketildi = true;
-      git(e.deltaY > 0 ? 1 : -1);
+      sonDelta = d;
+      if (d < 4 || kilit || simdi - sonAdim < GECIS_MS + 100) return;
+      if (aralik > 120 || artiyor) {
+        sonAdim = simdi;
+        ileriGit();
+      }
     }, { passive: false });
 
-    // Dokunma: yukarı çek = sıradaki
+    // Dokunma: yukarı çek = sıradaki, aşağı çek = önceki
     let y0 = null;
     band.addEventListener("touchstart", (e) => { y0 = e.touches[0].clientY; }, { passive: true });
     band.addEventListener("touchend", (e) => {
       if (y0 === null) return;
       const dy = y0 - e.changedTouches[0].clientY;
       y0 = null;
-      if (Math.abs(dy) > 40) git(dy > 0 ? 1 : -1);
+      if (Math.abs(dy) > 40) (dy > 0 ? ileriGit : geriGit)();
     }, { passive: true });
 
     // Klavye
     band.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowDown" || e.key === "PageDown") { e.preventDefault(); git(1); }
-      if (e.key === "ArrowUp" || e.key === "PageUp") { e.preventDefault(); git(-1); }
+      if (e.key === "ArrowDown" || e.key === "PageDown" || e.key === "ArrowUp" || e.key === "PageUp" || e.key === " ") {
+        e.preventDefault();
+        (e.key === "ArrowUp" || e.key === "PageUp" ? geriGit : ileriGit)();
+      }
     });
 
     ciz();
   }
 
   KATEGORILER.forEach(desteKur);
+
+  function hepsiniSigdir() { tumKartlar.forEach(sigdir); }
+  hepsiniSigdir();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(hepsiniSigdir);
+  let yenidenTimer;
+  window.addEventListener("resize", () => {
+    clearTimeout(yenidenTimer);
+    yenidenTimer = setTimeout(hepsiniSigdir, 120);
+  });
 
   // Denge çubuğu
   const toplam = say.olumlu + say.gelisme + say.olumsuz || 1;

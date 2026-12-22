@@ -1,14 +1,14 @@
 :root {
   --bg: #0e1116;
-  --ink: #eef1f5;
-  --muted: #98a2b3;
+  --ink: #f2f4f8;
+  --muted: #b3bcc9;
   --pos: #3ddc97;
   --dev: #5aa9ff;
   --neg: #ff6b5e;
-  --line: rgba(255,255,255,.08);
+  --line: rgba(255,255,255,.09);
   --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
   --serif: "Lora", Georgia, "Times New Roman", serif;
-  --peek: 16px; /* arkadaki kartların görünen kenarı */
+  --peek: 14px; /* arkadaki kartların görünen kenarı */
 }
 * { box-sizing: border-box; margin: 0; }
 html, body { height: 100%; }
@@ -17,14 +17,14 @@ body {
   color: var(--ink);
   font: 15px/1.5 var(--sans);
   display: flex; flex-direction: column;
-  min-height: 100dvh;
+  height: 100dvh; overflow: hidden; /* her şey tek ekrana sığar */
 }
 a { color: inherit; }
 
 /* ÜST: marka + denge çubuğu */
 .top {
   display: grid; grid-template-columns: 1fr minmax(240px, 420px) 1fr;
-  align-items: center; gap: 16px; padding: 16px 24px 8px;
+  align-items: center; gap: 16px; padding: 12px 24px 4px; flex: none;
 }
 .brand { display: flex; align-items: center; gap: 10px; }
 .brand h1 { font-size: 19px; font-weight: 800; letter-spacing: .2px; }
@@ -39,14 +39,14 @@ a { color: inherit; }
 .bar { display: flex; height: 10px; border-radius: 99px; overflow: hidden; background: var(--line); }
 .seg { height: 100%; transition: width .6s cubic-bezier(.2,.8,.2,1); }
 .seg.pos { background: var(--pos); } .seg.dev { background: var(--dev); } .seg.neg { background: var(--neg); }
-.legend { margin-top: 6px; font-size: 12px; color: var(--muted); text-align: center; }
+.legend { margin-top: 4px; font-size: 12px; color: var(--muted); text-align: center; }
 .week { text-align: right; color: var(--muted); font-size: 13px; }
-.theme { padding: 4px 24px 12px; text-align: center; color: var(--muted); font-family: var(--serif); font-style: italic; font-size: 15px; }
+.theme { flex: none; padding: 2px 24px 8px; text-align: center; color: var(--muted); font-family: var(--serif); font-style: italic; font-size: 15px; }
 
 /* SAHNE: üç eşit bant, tek ekran */
-.stage { flex: 1; display: flex; gap: 8px; padding: 0 12px 12px; min-height: 0; }
+.stage { flex: 1; display: flex; gap: 8px; padding: 0 12px 6px; min-height: 0; }
 .band {
-  flex: 1 1 0; min-width: 0; border-radius: 16px; padding: 20px 20px 14px;
+  flex: 1 1 0; min-width: 0; min-height: 0; border-radius: 16px; padding: 16px 18px 10px;
   background: linear-gradient(180deg, color-mix(in srgb, var(--c) 12%, transparent), transparent 60%), #141922;
   border: 1px solid var(--line);
   overflow: hidden; outline: none; display: flex; flex-direction: column;
@@ -54,50 +54,55 @@ a { color: inherit; }
 .band.pos { --c: var(--pos); } .band.dev { --c: var(--dev); } .band.neg { --c: var(--neg); }
 .band:focus-visible { border-color: color-mix(in srgb, var(--c) 60%, transparent); }
 
-/* Başlık: %40 büyük (13px → 18px) ve altında 2 satır boşluk */
+/* Bant başlığı: %40 büyük, altında ~2 satır boşluk */
 .band h2 {
+  flex: none;
   font-size: 18.2px; font-weight: 800; text-transform: uppercase; letter-spacing: 2.2px;
   color: var(--c); display: flex; align-items: center; gap: 10px;
-  margin-bottom: 3em;
+  margin-bottom: 1.6em;
 }
 .dot { width: 11px; height: 11px; border-radius: 50%; background: var(--c); }
 
-/* KART YIĞINI: tüm kartlar aynı hücrede üst üste */
+/* KART YIĞINI: tüm kartlar aynı hücrede üst üste, sütunun altına kadar uzar */
 .deck {
-  display: grid; position: relative;
-  padding-bottom: calc(var(--peek) * 3);
+  flex: 1; min-height: 0;
+  display: grid; grid-template-rows: minmax(0, 1fr); grid-template-columns: minmax(0, 1fr);
+  padding-bottom: var(--pad, 0px);
 }
 .card {
-  grid-area: 1 / 1; align-self: stretch;
+  grid-area: 1 / 1; min-height: 0;
   --y: 0px; --sc: 1;
+  font-size: var(--fs, 18px);
   translate: 0 var(--y); scale: var(--sc);
   transform-origin: 50% 100%;
   background: #1b222d; border: 1px solid var(--line); border-top: 3px solid var(--c);
-  border-radius: 12px; padding: 20px 20px 16px;
+  border-radius: 12px; padding: 1em 1.1em .8em;
   box-shadow: 0 6px 22px rgba(0,0,0,.35);
   transition: translate .55s cubic-bezier(.2,.8,.2,1), scale .35s cubic-bezier(.2,.8,.2,1),
               opacity .45s ease, box-shadow .35s;
-  display: flex; flex-direction: column;
+  display: flex; flex-direction: column; overflow: hidden;
 }
-.card.top:hover { scale: calc(var(--sc) + .05); box-shadow: 0 14px 38px rgba(0,0,0,.55); z-index: 99 !important; }
+.card.scroll { overflow-y: auto; }
+.card > * { flex: none; transition: opacity .35s; }
+.card.top:hover { scale: calc(var(--sc) + .03); box-shadow: 0 14px 38px rgba(0,0,0,.55); }
 .card.behind { pointer-events: none; }
 .card.behind > * { opacity: 0; }
-.card > * { transition: opacity .35s; }
-.card.gone { translate: 0 -130%; opacity: 0; pointer-events: none; }
-.card.far { opacity: 0; pointer-events: none; }
+.card.gone { translate: 0 -135%; pointer-events: none; }
+.card.far { pointer-events: none; }
+.card.notrans, .card.notrans > * { transition: none !important; }
 
-/* Kart içi: başlık / spot / metin arasında 1'er satır boşluk */
-.card h3 { font-size: 20px; line-height: 1.25; font-weight: 800; margin-bottom: 1.5em; }
-.card .spot { font-family: var(--serif); font-weight: 500; font-style: italic; font-size: 16px; line-height: 1.45; color: var(--c); margin-bottom: 1.5em; }
-.card .metin { color: var(--muted); font-size: 14.5px; line-height: 1.55; }
-.meta { margin-top: auto; padding-top: 18px; font-size: 12.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+/* Kart içi: başlık / spot / metin arasında 1'er satır boşluk; yazı boyutu karta sığacak şekilde ayarlanır */
+.card h3 { font-size: 1.3em; line-height: 1.22; font-weight: 800; margin-bottom: 1em; }
+.card .spot { font-family: var(--serif); font-weight: 500; font-style: italic; font-size: 1.02em; line-height: 1.4; color: var(--c); margin-bottom: 1em; }
+.card .metin { color: #cdd4df; font-size: 1em; line-height: 1.5; }
+.meta { margin-top: auto; padding-top: .8em; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
 .meta strong { color: var(--ink); font-weight: 700; }
-.meta a { color: var(--c); text-decoration: none; font-weight: 600; }
+.meta a { color: var(--c); text-decoration: none; font-weight: 700; }
 .meta a:hover { text-decoration: underline; }
-.empty { color: var(--muted); font-size: 13px; padding: 8px 0; }
+.empty { color: var(--muted); font-size: 14px; padding: 8px 0; }
 
 /* Gezinme çubuğu */
-.nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; padding-top: 10px; font-size: 12px; color: var(--muted); }
+.nav { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 8px; font-size: 12px; color: var(--muted); }
 .nav button {
   background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 99px;
   padding: 4px 12px; font: inherit; cursor: pointer;
@@ -105,14 +110,15 @@ a { color: inherit; }
 .nav button:hover:not(:disabled) { border-color: var(--c); color: var(--c); }
 .nav button:disabled { opacity: .3; cursor: default; }
 
-.foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 4px 24px 14px; font-size: 12px; color: var(--muted); }
+.foot { flex: none; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 0 24px 8px; font-size: 12px; color: var(--muted); }
 
 /* MOBİL: yatay kaydırmalı üç bant */
 @media (max-width: 760px) {
-  .top { grid-template-columns: 1fr; gap: 8px; padding: 12px 16px 4px; }
+  .top { grid-template-columns: 1fr; gap: 6px; padding: 10px 16px 2px; }
   .week { text-align: left; }
-  .stage { overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; padding: 0 16px 12px; }
-  .band { flex: 0 0 88%; scroll-snap-align: center; }
+  .theme { display: none; }
+  .stage { overflow-x: auto; scroll-snap-type: x mandatory; gap: 10px; padding: 0 16px 6px; }
+  .band { flex: 0 0 90%; scroll-snap-align: center; }
   .deck { touch-action: pan-x; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

@@ -62,6 +62,36 @@
       "kaynak": "Boston Globe",
       "url": "https://www.bostonglobe.com/2026/12/15/business/openai-leaders-push-new-federal-agency-regulate-ai-tech/",
       "tarih": "2026-12-15"
+    },
+    {
+      "id": "2026-12-olumlu-3",
+      "kategori": "olumlu",
+      "baslik": "Tek bir yüz fotoğrafından hastanın risk düzeyini tahmin eden yapay zeka modeli",
+      "spot": "Hastaneye gelişte çekilen bir fotoğraf, acil servisteki risk değerlendirmesine yardımcı olabilir.",
+      "ozet": "Kopenhag Üniversitesi araştırmacıları, hastanın ölüm riskini tek bir yüz fotoğrafından tahmin eden bir model geliştirdi. Herlev Hastanesi acil servisindeki yaklaşık 28 bin görüntüyle eğitilen model, çalışmaya göre klasik değerlendirmelerden daha iyi sonuç verdi. Bu bir araştırma sonucu; amaç doktorun yerini almak değil, ağır hastaların gözden kaçmasını önlemek.",
+      "kaynak": "ScienceDaily (Kopenhag Üniv.)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+      "tarih": "2026-12-19"
+    },
+    {
+      "id": "2026-12-olumsuz-3",
+      "kategori": "olumsuz",
+      "baslik": "Veri merkezlerine karşı yerel tepki büyüyor",
+      "spot": "Yüzlerce kısıtlama geldi; sektör toplumun rızasını kaybetme riskiyle karşı karşıya.",
+      "ozet": "Fortune'a göre ABD'de yerel yönetimler yüzlerce veri merkezi kısıtlaması getirdi. Indiana'da bir sivil örgüt, son iki yılda 20'den fazla projeyi durdurduğunu söylüyor. Sektör, hem toplulukların onayını almak hem de yatırım akışını sürdürmek zorunda; bu, 2027'nin en zor sınavlarından biri olarak görülüyor.",
+      "kaynak": "Fortune",
+      "url": "https://fortune.com/2026/12/20/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check/",
+      "tarih": "2026-12-20"
+    },
+    {
+      "id": "2026-12-gelisme-3",
+      "kategori": "gelisme",
+      "baslik": "ABD Kongresi, yapay zeka çipi ihracat kısıtlarını kabul etti",
+      "spot": "Temsilciler Meclisi 331-0 oyla onayladı; metin Trump'ın imzasına gidiyor.",
+      "ozet": "Temsilciler Meclisi, Senato'nun bir gün önce onayladığı ihracat kontrolü paketini oybirliğine yakın bir farkla, 331-0 kabul etti. Paket, gelişmiş yapay zeka çiplerinin Çin'e satışını kısıtlıyor, çiplere konum takibi şartı getiriyor ve müttefikleri aynı çizgiye çekmeyi amaçlıyor. Metin şimdi Başkan Trump'ın imzasını bekliyor.",
+      "kaynak": "NBC News",
+      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+      "tarih": "2026-12-21"
     }
   ]
 }
