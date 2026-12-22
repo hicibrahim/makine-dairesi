@@ -1,0 +1,18 @@
+[
+  {"ad": "The Guardian", "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss", "yz_ozel": true},
+  {"ad": "The New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", "yz_ozel": false},
+  {"ad": "BBC", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "yz_ozel": false},
+  {"ad": "NPR", "url": "https://feeds.npr.org/1019/rss.xml", "yz_ozel": false},
+  {"ad": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/technology-lab", "yz_ozel": false},
+  {"ad": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "yz_ozel": true},
+  {"ad": "MIT Technology Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "yz_ozel": true},
+  {"ad": "Wired", "url": "https://www.wired.com/feed/tag/ai/latest/rss", "yz_ozel": true},
+  {"ad": "Zeteo", "url": "https://zeteo.com/feed", "yz_ozel": false},
+  {"ad": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "yz_ozel": false},
+  {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji", "yz_ozel": false},
+  {"ad": "Webrazzi", "url": "https://webrazzi.com/feed/", "yz_ozel": false},
+  {"ad": "DW Türkçe", "url": "https://rss.dw.com/xml/rss-tur-all", "yz_ozel": false},
+  {"ad": "OpenAI", "url": "https://openai.com/news/rss.xml", "yz_ozel": true},
+  {"ad": "Google", "url": "https://blog.google/technology/ai/rss/", "yz_ozel": true},
+  {"ad": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "yz_ozel": true}
+]

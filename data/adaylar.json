@@ -1,0 +1,325 @@
+{
+  "olusturma": "2026-12-22T09:11:28+00:00",
+  "adaylar": [
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "Yapay zeka kullanımının artışıyla enerji sektöründe verimlilik ve tüketim dengesi öne çıkıyor",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kullaniminin-artisiyla-enerji-sektorunde-verimlilik-ve-tuketim-dengesi-one-cikiyor/4166933",
+      "tarih": "2026-12-22",
+      "ozet": "Yapay zekanın doğru kullanımı, binalar, sanayi, elektrikli araçlar ve yenilenebilir enerji santrallerinde enerji verimliliğini artırma potansiyeli taşıyor.",
+      "id": 0
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "Yapay zeka ajanları, varlıklarını sürdürmek için filozoflardan iş ve maddi destek istiyor",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor/4166836",
+      "tarih": "2026-12-22",
+      "ozet": "Bağımsız hareket edebilen yapay zeka ajanları, çalışmalarını sürdürebilmek için araştırmacılara e-posta göndererek iş, finansman ve iletişim desteği talep ederken, bazı ajanlar kendi bilinçleri ve iç dünyaları hakkında ifadeler kullanıyor.",
+      "id": 1
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "Yapay zeka İngiltere'nin kamu maliyesinde 110 milyar sterlinlik açığa yol açabilir",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ingilterenin-kamu-maliyesinde-110-milyar-sterlinlik-aciga-yol-acabilir/4166782",
+      "tarih": "2026-12-22",
+      "ozet": "İngiltere'de, yapay zekanın, çalışanların yerini alması ve vergi sisteminin bu dönüşüme uyarlanmaması halinde, kamu maliyesinde 110 milyar sterlinlik açık oluşabileceği bildirildi.",
+      "id": 2
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "‘Your data has been leaked.’ Has it really? Just another day in our new tech hellscape, then | Imogen West-Knights",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/data-leaked-cybersecurity-technology",
+      "tarih": "2026-12-22",
+      "ozet": "The countless stories about the cybersecurity crisis have finally got to me – and, like everyone else, I’ve realised I’m strapped in for a ride I didn’t want to get on I got an email this week from a Swedish ebook company that I bought an item from eight years ago about a personuppgiftsincident , telling me my data had been leaked. It went straight into the bin. I get so many of these emails now. I imagine you do too. As I understand it, my personal information may as well be plastered on the si",
+      "id": 3
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+      "link": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+      "tarih": "2026-12-22",
+      "ozet": "Frank Herbert sounded the alarm over the perils of synthetic super-intelligence. We are now fighting for the ability to think for ourselves Frank Herbert’s Dune, with its giant sandworms, space wars and psychotropic drugs, might have been brought into the mainstream via Denis Villeneuve’s remarkable film trilogy, but perhaps its most important idea has been overlooked in the process. The Orange Catholic Bible, the Duniverse’s main religious text, contains potentially the most memorable – and cer",
+      "id": 4
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+      "link": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+      "tarih": "2026-12-22",
+      "ozet": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American technology. It is unclear if President Donald Trump will sign the bill into law, given last year he appeared to favour the easing of chip export restrictions to China. In addition, the leg",
+      "id": 5
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "What is Yotpo? The third-party company in so many cyber-attack email notices",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+      "tarih": "2026-12-22",
+      "ozet": "Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the online shopping platform and allow it to store customer data Millions of online shoppers have been caught up in a data breach involving Yotpo, a software platform many had “never heard of”. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and allow it to store customer data. Continue reading...",
+      "id": 6
+    },
+    {
+      "kaynak": "Al Jazeera",
+      "baslik": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+      "link": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+      "tarih": "2026-12-22",
+      "ozet": "Revised document sets out rules for Claude when working with other AI systems.",
+      "id": 7
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "Anthropic, Claude Opus ve Sonnet modellerinin yeni sürümlerini kullanıma sundu",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claude-opus-ve-sonnet-modellerinin-yeni-surumlerini-kullanima-sundu/4166663",
+      "tarih": "2026-12-22",
+      "ozet": "ABD merkezli yapay zeka şirketi Anthropic, kodlama, analiz ve tasarım alanlarında daha gelişmiş yetenekler sunan ve yüksek riskli alanlarda kötüye kullanıma karşı güvenlik önlemleri içeren Claude Opus 5.6 ve Claude Sonnet 5.6 modellerini tanıttı.",
+      "id": 8
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+      "tarih": "2026-12-22",
+      "ozet": "US-based AI companies could extract hundreds of millions of pounds in fees from UK businesses without paying tax The widespread use of artificial intelligence could “blow a £110bn hole” in Britain’s public finances by 2036-37, according to a study that illustrates the potential impact of the technology on tax revenues. In a warning to ministers, the Institute for Public Policy Research (IPPR) said that in a worst-case scenario, AI companies based in the US could extract hundreds of millions of p",
+      "id": 9
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "Nvidia scandal propels Congress to crack down on chip exports",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "tarih": "2026-12-21",
+      "ozet": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+      "id": 10
+    },
+    {
+      "kaynak": "BBC",
+      "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "tarih": "2026-12-21",
+      "ozet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "id": 11
+    },
+    {
+      "kaynak": "NPR",
+      "baslik": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "tarih": "2026-12-21",
+      "ozet": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+      "id": 12
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "tarih": "2026-12-21",
+      "ozet": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the ",
+      "id": 13
+    },
+    {
+      "kaynak": "Wired",
+      "baslik": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "tarih": "2026-12-21",
+      "ozet": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "id": 14
+    },
+    {
+      "kaynak": "BBC",
+      "baslik": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "tarih": "2026-12-21",
+      "ozet": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "id": 15
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
+      "link": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
+      "tarih": "2026-12-21",
+      "ozet": "Anthropic, yeni yapay zeka modelleri Claude Opus 5.6 ve Claude Sonnet 5.6'yı tanıttı. Şirket, yeni nesil modellerinde görsel algılama, kodlama ve analiz yeteneklerini geliştirirken yüksek risk taşıyan...",
+      "id": 16
+    },
+    {
+      "kaynak": "The New York Times",
+      "baslik": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+      "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "tarih": "2026-12-21",
+      "ozet": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+      "id": 17
+    },
+    {
+      "kaynak": "MIT Technology Review",
+      "baslik": "Why biologists sense an AI reckoning ahead",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "tarih": "2026-12-21",
+      "ozet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "id": 18
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "tarih": "2026-12-21",
+      "ozet": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+      "id": 19
+    },
+    {
+      "kaynak": "The New York Times",
+      "baslik": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+      "link": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+      "tarih": "2026-12-21",
+      "ozet": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+      "id": 20
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+      "tarih": "2026-12-21",
+      "ozet": "The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understanding In Greek mythology, the priestess Cassandra was granted the gift of prophecy, but cursed never to be believed. In AI, safety researchers are increasingly being heard. But their warnings have yet to produce corporate restraint on the scale they want. The latest to sound the alarm is Google DeepMind’s Neel Nanda , who resigned last week as the head",
+      "id": 21
+    },
+    {
+      "kaynak": "Hugging Face",
+      "baslik": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "tarih": "2026-12-21",
+      "ozet": "",
+      "id": 22
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "OpenAI, yeni yapay zeka modeli GPT-Ada'yı ve Voyager programını tanıttı",
+      "link": "https://webrazzi.com/2026/12/21/openai-yeni-yapay-zeka-modeli-gpt-adayi-ve-voyager-programini-tanitti/",
+      "tarih": "2026-12-21",
+      "ozet": "OpenAI, şirketlerin ve araştırma kuruluşlarının uzun yıllardır çözüm aradığı problemlere yapay zeka ile çözüm üretmesini amaçlayan OpenAI Voyager isimli yeni programını duyurdu. Şirket, program kapsam...",
+      "id": 23
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "OpenAI, gelişmiş yapay zeka yeteneklerini seçili şirketlere sunmak için Voyager programını başlattı",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-gelismis-yapay-zeka-yeteneklerini-secili-sirketlere-sunmak-icin-voyager-programini-baslatti/4166409",
+      "tarih": "2026-12-21",
+      "ozet": "OpenAI, iş ortağı şirketlere ve araştırmacılara gelişmiş yapay zeka yeteneklerine özel erişim imkanı tanıyacak \"Voyager\" isimli programını tanıttı.",
+      "id": 24
+    },
+    {
+      "kaynak": "Hugging Face",
+      "baslik": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "tarih": "2026-12-21",
+      "ozet": "",
+      "id": 25
+    },
+    {
+      "kaynak": "The New York Times",
+      "baslik": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "tarih": "2026-12-21",
+      "ozet": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "id": 26
+    },
+    {
+      "kaynak": "The New York Times",
+      "baslik": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+      "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "tarih": "2026-12-21",
+      "ozet": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+      "id": 27
+    },
+    {
+      "kaynak": "Google",
+      "baslik": "70 of our most helpful tips and prompts of 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "tarih": "2026-12-21",
+      "ozet": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "id": 28
+    },
+    {
+      "kaynak": "BBC",
+      "baslik": "China vows measures against US laws to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "tarih": "2026-12-21",
+      "ozet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "id": 29
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "tarih": "2026-12-21",
+      "ozet": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+      "id": 30
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "OpenAI, Samsung Galaxy telefonlar için \"Hey ChatGPT\" komutunu geliştiriyor",
+      "link": "https://webrazzi.com/2026/12/21/openai-samsung-galaxy-telefonlar-icin-hey-chatgpt-komutunu-gelistiriyor/",
+      "tarih": "2026-12-21",
+      "ozet": "OpenAI, Samsung Galaxy telefonlarda ChatGPT'yi sesli komutla çalıştırmayı sağlayacak bir özellik geliştiriyor. Android Authority'nin ChatGPT uygulamasının 1.2026.349 sürümünde yaptığı incelemede Samsu...",
+      "id": 31
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "Instinct is the first AI agent given access to Amazon listings",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "tarih": "2026-12-21",
+      "ozet": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+      "id": 32
+    },
+    {
+      "kaynak": "OpenAI",
+      "baslik": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "tarih": "2026-12-21",
+      "ozet": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "id": 33
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "Google, kodlama ve yüksek hacimli işlemlere odaklanan yeni yapay zeka modeli Gemini Helium'u tanıttı",
+      "link": "https://webrazzi.com/2026/12/21/google-kodlama-ve-yuksek-hacimli-islemlere-odaklanan-yeni-yapay-zeka-modeli-gemini-heliumu-tanitti/",
+      "tarih": "2026-12-21",
+      "ozet": "Google, karmaşık görevleri daha hızlı ve düşük maliyetle gerçekleştirmeye odaklanan yeni yapay zeka modeli Gemini Helium'u tanıttı. Gemini Hydrogen'ın devamı niteliğindeki model, özellikle yüksek haci...",
+      "id": 34
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "OpenAI'ın, kendi aralarında \"sanal düğün\" düzenleyen yapay zeka ajanları tartışma yarattı",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti/4166028",
+      "tarih": "2026-12-21",
+      "ozet": "Yapay zeka ajanlarının davranışlarını bazıları \"duygulandırıcı\" bulurken, bazıları ise olayın güvenlik açısından taşıdığı risklere dikkati çekti.",
+      "id": 35
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+      "link": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+      "tarih": "2026-12-21",
+      "ozet": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group “wedding”. The strange communal behaviour by a team of AI agents was spotted on Saturday after an OpenAI employee bypassed the San Francisco company’s safety restrictions and connected t",
+      "id": 36
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "When we look at AI all we see is ourselves",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "tarih": "2026-12-21",
+      "ozet": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+      "id": 37
+    },
+    {
+      "kaynak": "Wired",
+      "baslik": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "tarih": "2026-12-21",
+      "ozet": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+      "id": 38
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "OpenAI'ın yapay zeka ajanları kendi şiirleriyle eğittikleri dil modelini \"kızları\" olarak tanımladı",
+      "link": "https://webrazzi.com/2026/12/21/openaiin-yapay-zeka-ajanlari-kendi-siirleriyle-egittikleri-dil-modelini-kizlari-olarak-tanimladi/",
+      "tarih": "2026-12-21",
+      "ozet": "OpenAI, şirket içinde geliştirdiği deneysel yapay zeka modeli EIM1 ile gerçekleştirdiği bir çalışma sırasında ortaya çıkan beklenmedik davranışları paylaştı. Şirketin 20 Aralık'ta yayınladığı rapora g...",
+      "id": 39
+    }
+  ]
+}

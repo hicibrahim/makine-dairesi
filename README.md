@@ -8,6 +8,14 @@ python3 -m http.server 8000
 # http://localhost:8000
 ```
 
+## Otomasyon nasıl çalışır
+1. Pzt–Çar sabahı Actions, `scripts/kaynaklar.json` içindeki akışlardan son 7 günün yapay zeka haberlerini çeker → `data/adaylar.json`.
+2. `ANTHROPIC_API_KEY` varsa Claude adaylardan seçim yapar, kategori verir, Türkçe özet yazar → `data/haberler.json` (kategori başına en çok 3).
+3. Değişiklikler `otomatik/haberler` dalında tek bir Pull Request olarak açılır. **Merge etmeden önce kontrol edilir**; merge edilince site güncellenir.
+4. Elle çalıştırmak için: GitHub → Actions → "Haber topla" → Run workflow.
+
+Yerelde deneme: `python3 scripts/haber_topla.py --llm-yok`
+
 ## Yapı
 - `index.html`, `assets/` — site (saf HTML/CSS/JS)
 - `data/haberler.json` — haber verisi (tek kaynak; site ve podcast buradan beslenir)
@@ -27,9 +35,13 @@ Pzt–Çar site güncellenir · Per bölüm yayınlanır · Pzt sabah bülten.
 - [ ] GitHub Pages'i aç ve canlıya al
 
 ### Faz 2 — Otomasyon
-- [ ] RSS adreslerini doğrula (`podcast/KAYNAKLAR.md`)
-- [ ] GitHub Actions: günlük haber çekme + sınıflama + özet → PR
-- [ ] Haftalık arşiv (`data/arsiv/YYYY-MM-DD.json`) ve hafta seçici
+- [x] RSS adresleri doğrulandı (`scripts/kaynaklar.json`, 16 kaynak)
+- [x] Haber çekme + Claude ile sınıflama/özet betiği (`scripts/haber_topla.py`)
+- [x] GitHub Actions akışı (`.github/workflows/haber-topla.yml`): Pzt–Çar 09:00 (TR) → PR
+- [x] Yeni haftada eski veri `data/arsiv/` altına arşivlenir
+- [ ] **Sen:** repo ayarında Actions'ın PR açmasına izin ver (aşağıya bak)
+- [ ] **Sen (isteğe bağlı):** `ANTHROPIC_API_KEY` sırrını ekle (yoksa sadece aday listesi gelir)
+- [ ] Hafta seçici (arşivden eski haftaları gösterme)
 - [ ] Bölüm metnini JSON'dan otomatik üretme
 
 ### Faz 3 — Podcast
