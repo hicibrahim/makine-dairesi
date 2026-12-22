@@ -1,4 +1,4 @@
-# Yapay Zeka Nabzı
+# Makine Dairesi: Yapay Zekada Bugün
 
 Yapay zekada olumlu, olumsuz ve gelişmeleri tek ekranda gösteren site + Türkçe podcast (**Makine Dairesi: Yapay Zekada Bugün**).
 
@@ -9,11 +9,11 @@ python3 -m http.server 8000
 ```
 
 ## Otomasyon nasıl çalışır
-Her sabah **08:00 (İstanbul)** Claude masaüstü uygulamasındaki zamanlanmış görev (`yzn-gunluk-guncelleme`) çalışır:
+Hafta içi (Pzt–Cum) her sabah **08:00 (İstanbul)** Claude masaüstü uygulamasındaki zamanlanmış görev (`yzn-gunluk-guncelleme`) çalışır:
 1. Önceki günün haberlerini `data/arsiv/GGGG-AA-GG.json` olarak arşive alır, `data/arsiv/index.json` yenilenir (`python3 -I scripts/haber_topla.py --arsivle`). Site altındaki **Arşiv** bağlantısı (`arsiv.html`) bu günleri gösterir.
 2. `scripts/kaynaklar.json` akışlarını ve web aramasını tarar, 9 haber seçer (kategori başına 3), tüm linkleri açıp doğrular. Arşivdeki haberler tekrar seçilmez.
-3. `data/haberler.json` (tek kaynak) güncellenir; Salı–Cuma ise günlük brief metni `podcast/gunluk/GGGG-AA-GG.md` yazılır.
-4. Hepsi `taslak/GGGG-AA-GG` dalına gider; GitHub'a push edilince `taslak-pr.yml` Pull Request açar. **Onay = PR'ı merge etmek**; merge edilince site yenilenir. Uygulama açık ve bilgisayar uyanık olmalı.
+3. `data/haberler.json` (tek kaynak) güncellenir; Konuk günü (Perşembe) hariç günlük brief metni `podcast/gunluk/GGGG-AA-GG.md` yazılır.
+4. Kontroller geçerse doğrudan `main`'e commit edilip push edilir; **PR onayı yoktur, yayın otomatiktir** (23 Aralık 2026'dan itibaren). Sorun çıkarsa `git revert` ile geri alınır. Uygulama açık ve bilgisayar uyanık olmalı.
 
 Elle çalıştırma: `python3 -I scripts/haber_topla.py --llm-yok` (adaylar), `--arsivle` (arşive al), `--arsiv-urller` (arşivdeki linkler).
 `ANTHROPIC_API_KEY` tanımlıysa betik seçim/özeti kendisi de yapabilir (şu an kullanılmıyor).
@@ -26,7 +26,7 @@ Elle çalıştırma: `python3 -I scripts/haber_topla.py --llm-yok` (adaylar), `-
 - `metodoloji.html` — sınıflandırma ölçütleri
 
 ## Ritim
-Site her sabah 08:00'de yenilenir · Pzt 12.00 konuklu bölüm (25–30 dk) · Sal–Cum 12.00 günlük brief (~5 dk).
+Site her sabah 08:00'de yenilenir · Per 12.00 konuklu bölüm (25–30 dk) · Pzt, Sal, Çar, Cum 12.00 günlük brief (~5 dk). Hafta sonu yok.
 
 ## Yapılacaklar
 ### Faz 1 — MVP (şimdi)

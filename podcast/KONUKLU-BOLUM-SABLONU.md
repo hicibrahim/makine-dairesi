@@ -1,7 +1,7 @@
 # Makine Dairesi · Konuklu Bölüm Şablonu
 
 **Format:** Haftanın konuklu bölümü · tek konu · ses ve video · 25–30 dakika
-**Yayın:** Her Pazartesi 12.00 (konuk uygun değilse haftada başka bir gün) · **Sıklık:** Haftada en az 1 konuk
+**Yayın:** Her Perşembe 12.00 (konuk uygun değilse haftada başka bir gün; o gün brief yapılır, konuklu bölüm kayar) · **Sıklık:** Haftada en az 1 konuk
 **Dosya adı:** `podcast/konuklu/YYYY-AA-GG-konuk-adi.md`
 
 ## Bölüm bilgileri

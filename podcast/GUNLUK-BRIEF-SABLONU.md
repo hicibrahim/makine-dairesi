@@ -1,7 +1,7 @@
 # Makine Dairesi · Günlük Brief Şablonu
 
 **Format:** Günün gelişmeleri · tek sunucu · üç kısa başlık · yaklaşık 5 dakika (~700 kelime, dakikada ~145 kelime)
-**Yayın:** Salı–Cuma (konuk günü hariç) 12.00 · **Dosya adı:** `podcast/gunluk/YYYY-AA-GG.md`
+**Yayın:** Pazartesi, Salı, Çarşamba, Cuma (Perşembe konuklu bölüm günü) 12.00 · **Dosya adı:** `podcast/gunluk/YYYY-AA-GG.md`
 **Kaynak:** O sabah 08:00'de siteye giren 9 haber (`data/haberler.json`). Her başlıktan en önemli 1–2 haber anlatılır; kalanlar tek cümleyle anılır ya da siteye bırakılır.
 
 ## Bölüm bilgileri
@@ -51,7 +51,7 @@ Haberlerin kaynak linkleri bölüm açıklamasında. Yarın aynı saatte görü�
 - Görüş/yorum içeriği haber gibi sunulmaz.
 
 ## ÇEKİM LİSTESİ
-- [ ] Sabah PR onaylandı ve site yenilendi
+- [ ] Sabah 08:00 güncellemesi yayında, site yenilendi
 - [ ] Metin bir kez yüksek sesle okundu, rakamlar kaynakla karşılaştırıldı
 - [ ] Sessiz oda, mikrofon ağıza 10–15 cm
 - [ ] Gürültü azaltma + ses seviyesi normalizasyonu (−16 LUFS)

@@ -19,23 +19,24 @@
 **Kime sesleniyor:** Öğle arasında gelişmeleri takip etmek isteyen genel dinleyici, yapay zekanın kendi mesleğine etkisini izleyen çalışanlar, alana ilgi duyan öğrenciler.
 
 ## Haftalık düzen
-Haftada 1 konuklu bölüm + 4 günlük brief.
+Haftada 1 konuklu bölüm + 4 günlük brief. **Hafta sonu yayın ve site güncellemesi yok.**
 
 | Gün | 08:00 (İstanbul) | 12:00 yayın | Bölüm türü |
 |---|---|---|---|
-| **Pazartesi** | Site yenilenir, dünün haberleri arşive alınır | **Konuklu bölüm** (25–30 dk, ses ve video) | Konuklu |
-| **Salı** | aynı | **Günlük brief** (~5 dk) | Brief |
+| **Pazartesi** | Site yenilenir, önceki yayın günü arşive alınır | **Günlük brief** (~5 dk) | Brief |
+| **Salı** | aynı | **Günlük brief** | Brief |
 | **Çarşamba** | aynı | **Günlük brief** | Brief |
-| **Perşembe** | aynı | **Günlük brief** | Brief |
+| **Perşembe** | aynı | **Konuklu bölüm** (25–30 dk, ses ve video) | Konuklu |
 | **Cuma** | aynı | **Günlük brief** | Brief |
-| **Cumartesi–Pazar** | Site yenilenir ve arşivlenir | Yayın yok | |
+| **Cumartesi–Pazar** | yok | yok | |
 
-- Konuk günü Pazartesi öneriliyor (proje dosyasında "Pazartesi, uygun olduğu bir gün daha"). Konuk uygun değilse konuklu bölüm başka bir gün yapılır ve o günün briefi atlanır; brief günleri 4 kalır.
-- Her brief, **o sabah 08:00'de siteye giren haberlerden** üretilir. Metin sabah hazır olur, kayıt 12.00'den önce yapılır.
+- Konuk günü **Perşembe**. Konuk uygun değilse konuklu bölüm başka bir güne kayar ve o gün brief yapılır.
+- Site güncellemesi **otomatik yayınlanır** (PR onayı yok). Metinler `podcast/gunluk/` altında sabah hazır olur; kayıt 12.00'den önce yapılır.
+- Pazartesi sabahı, Cuma'dan sonraki haberler (Cuma–Pazartesi arası) tek günde taranır; arşivde Cuma'nın seti saklanır.
 - Brief metinleri `podcast/gunluk/YYYY-AA-GG.md`, konuklu bölüm hazırlıkları `podcast/konuklu/` altında tutulur.
 
 ## Roller
-- **Claude (otomatik, her sabah):** kaynak tarama, 9 haber seçimi, link doğrulama, site verisi, arşiv, günlük brief metni (PR olarak).
+- **Claude (otomatik, hafta içi her sabah):** kaynak tarama, 9 haber seçimi, link doğrulama, site verisi, arşiv, günlük brief metni; doğrudan yayına alır.
 - **Halil İbrahim Ciğer:** metni okuma/düzeltme, kayıt, yayın.
 - **Sefa Şengül:** proje ve program, konuk organizasyonu, konuklu bölüm soruları.
 
@@ -54,6 +55,7 @@ Haftada 1 konuklu bölüm + 4 günlük brief.
 - [ ] Bir deneme bölümünün kaydedilmesi
 
 ## Haftalık kontrol listesi
-- [ ] Pzt: konuk bölümü kaydı/yayını, soru listesi hazır
-- [ ] Sal–Cum: sabah PR onaylandı → site yenilendi → brief metni okundu → 12.00'de yayında
+- [ ] Çar: Perşembe konuğu için soru listesi hazır, kayıt planı net
+- [ ] Pzt, Sal, Çar, Cum: site 08:00'de yenilendi → brief metni okundu → 12.00'de yayında
+- [ ] Per: konuklu bölüm kaydı/yayını
 - [ ] Hafta içinde: arşiv sayfası güncel mi (`arsiv.html`)

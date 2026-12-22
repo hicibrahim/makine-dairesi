@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Yapay Zeka Nabzı: haber toplama ve (isteğe bağlı) sınıflama/özet.
+"""Makine Dairesi: haber toplama ve (isteğe bağlı) sınıflama/özet.
 
 1) kaynaklar.json içindeki RSS/Atom akışlarını çeker, son 3 günün yapay zeka haberlerini süzer
    ve data/adaylar.json dosyasına yazar.
@@ -181,7 +181,7 @@ def arsivdeki_urller():
     return urller
 
 
-ISTEM = """Sen "Yapay Zeka Nabzı" adlı Türkçe haber sitesinin editör asistanısın.
+ISTEM = """Sen "Makine Dairesi" adlı Türkçe haber sitesinin editör asistanısın.
 Aşağıdaki aday haberlerden bugün için en önemlilerini seç ve her birine kategori ver.
 
 Kategoriler:
