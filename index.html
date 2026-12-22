@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yapay Zeka Nabzı</title>
   <meta name="description" content="Yapay zekada bu hafta: olumlu, olumsuz ve gelişmeler tek ekranda.">
+  <link rel="preload" href="assets/fonts/figtree-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts.css">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -29,15 +31,18 @@
   <main class="stage" id="stage">
     <section class="band pos" data-k="olumlu" tabindex="0" aria-labelledby="h-olumlu">
       <h2 id="h-olumlu"><span class="dot"></span>Olumlu</h2>
-      <div class="cards" id="c-olumlu"></div>
+      <div class="deck" id="c-olumlu"></div>
+      <div class="nav" id="n-olumlu"></div>
     </section>
     <section class="band dev" data-k="gelisme" tabindex="0" aria-labelledby="h-gelisme">
       <h2 id="h-gelisme"><span class="dot"></span>Gelişmeler</h2>
-      <div class="cards" id="c-gelisme"></div>
+      <div class="deck" id="c-gelisme"></div>
+      <div class="nav" id="n-gelisme"></div>
     </section>
     <section class="band neg" data-k="olumsuz" tabindex="0" aria-labelledby="h-olumsuz">
       <h2 id="h-olumsuz"><span class="dot"></span>Olumsuz</h2>
-      <div class="cards" id="c-olumsuz"></div>
+      <div class="deck" id="c-olumsuz"></div>
+      <div class="nav" id="n-olumsuz"></div>
     </section>
   </main>
 

@@ -155,14 +155,15 @@ Kategoriler:
 Kurallar:
 - Her kategoriden en fazla {kb} haber seç; uygun haber yoksa o kategoriyi boş bırak. Zorlama.
 - Yalnızca sana verilen başlık ve özet metnindeki bilgiyi kullan. Hiçbir olgu, rakam veya isim UYDURMA.
-- Özet 2–3 cümle, sade ve abartısız Türkçe, KENDİ cümlelerinle (metni kopyalama).
+- "spot": başlığı tekrar etmeyen, tek cümlelik (en çok 18 kelime) vurucu giriş cümlesi.
+- "ozet": 2–3 cümle, sade ve abartısız Türkçe, KENDİ cümlelerinle (metni kopyalama).
 - Henüz kanıtlanmamış durumları "iddia ediliyor", "bildirildi" gibi ifadelerle ver.
 - Görüş/yorum yazılarını seçme; haber niteliğindekileri seç.
 - Aynı olayı anlatan haberlerden yalnızca birini seç.
 - "tema": seçtiğin haberleri özetleyen tek, sakin bir Türkçe cümle.
 
 SADECE şu JSON'u döndür, başka metin yazma:
-{{"tema": "...", "secimler": [{{"id": 0, "kategori": "olumlu|olumsuz|gelisme", "baslik": "Türkçe başlık", "ozet": "2-3 cümle"}}]}}
+{{"tema": "...", "secimler": [{{"id": 0, "kategori": "olumlu|olumsuz|gelisme", "baslik": "Türkçe başlık", "spot": "tek cümle", "ozet": "2-3 cümle"}}]}}
 
 Aday haberler:
 {adaylar}
@@ -223,6 +224,7 @@ def haberlere_ekle(adaylar, secim, bugun):
             "id": f"{a['tarih'][:7]}-{k}-{len(veri['haberler']) + 1}",
             "kategori": k,
             "baslik": s["baslik"].strip(),
+            "spot": (s.get("spot") or "").strip(),
             "ozet": s["ozet"].strip(),
             "kaynak": a["kaynak"],
             "url": a["link"],
