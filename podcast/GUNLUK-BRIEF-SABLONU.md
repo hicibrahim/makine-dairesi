@@ -6,7 +6,7 @@
 
 ## Bölüm bilgileri
 - Başlık formatı: `<GG Ay> · <günün tek cümlelik teması> | Makine Dairesi: Yapay Zekada Bugün`
-- Açıklama: günün cümlesi + haber kaynak linkleri
+- Açıklama: günün cümlesi + "Bugünün haberleri" listesi: 9 haberin sitedeki başlığı, kaynak adı ve linki (olumlu / olumsuz / gelişmeler gruplarında)
 
 ---
 
@@ -18,7 +18,10 @@ Merhaba, ben Halil İbrahim Ciğer. Makine Dairesi: Yapay Zekada Bugün'e hoş g
 **[0:20 Günün cümlesi, 15 sn]**
 Günün özeti tek cümlede: {{TEMA}}.
 
-**[0:35 OLUMLU, ~1,2 dk]**
+**[0:35 Bugünün başlıkları, 20 sn]**
+Bugün gündemde şunlar var: {{3–4 başlığı tek cümlede say}}. Hepsinin başlıkları ve kaynakları bölüm açıklamasında.
+
+**[0:55 OLUMLU, ~1,2 dk]**
 İyi haberlerle başlayalım.
 {{OLUMLU_1: kaynak adı + ne oldu → neden önemli, 3–4 cümle}}
 {{OLUMLU_2: 2–3 cümle}}
