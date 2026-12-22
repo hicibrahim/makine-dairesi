@@ -16,6 +16,9 @@ python3 -m http.server 8000
 
 Yerelde deneme: `python3 scripts/haber_topla.py --llm-yok`
 
+### Haftalık hazırlık (Çarşamba, otomatik)
+Claude masaüstü uygulamasındaki zamanlanmış görev (`yzn-haftalik-hazirlik`) her Çarşamba 09:00'da: adayları yeniler, 6 haberi seçer (linkler doğrulanır), `data/haberler.json` ve `podcast/bolum-NN.md` dosyalarını hazırlar, `taslak/YYYY-MM-DD` dalına koyar. Dal GitHub'a gidince `taslak-pr.yml` otomatik Pull Request açar. **Onay = PR'ı merge etmek.** Uygulama açık ve bilgisayar uyanık olmalı.
+
 ## Yapı
 - `index.html`, `assets/` — site (saf HTML/CSS/JS)
 - `data/haberler.json` — haber verisi (tek kaynak; site ve podcast buradan beslenir)

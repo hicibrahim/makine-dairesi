@@ -1,0 +1,29 @@
+name: Taslak PR
+
+# Haftalık taslak `taslak/...` dalına gönderilince otomatik Pull Request açar.
+# Onay = PR'ı merge etmek. Merge edilince site güncellenir.
+on:
+  push:
+    branches:
+      - "taslak/**"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  pr-ac:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: PR yoksa aç
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DAL: ${{ github.ref_name }}
+        run: |
+          if [ -z "$(gh pr list --head "$DAL" --state open --json number --jq '.[0].number')" ]; then
+            gh pr create --base main --head "$DAL" \
+              --title "Haftalık içerik taslağı (${DAL#taslak/})" \
+              --body "Otomatik hazırlanan haftalık haberler (data/haberler.json) ve podcast bölüm metni. Kaynak linklerini ve özetleri kontrol edin; uygunsa merge ederek onaylayın."
+          fi
