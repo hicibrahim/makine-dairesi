@@ -11,7 +11,7 @@
 ---
 
 ## METİN BİÇİMİ (kullanıcının onayladığı biçim, 23 Aralık 2026 örneği: `podcast/gunluk/2026-12-23.md`)
-**Renk kuralı:** Metin içinde `{{...}}` ile işaretli yerler **DEĞİŞKEN** (PDF'te kırmızı), işaretsiz yerler **SABİT** (siyah) metindir. Sabit cümleler her gün aynen kalır; yalnızca kırmızılar yeniden yazılır. Haberleri anlatan paragraflar (kaynak adıyla) günün haberlerinden yazılır.
+**Her kategoride EN FAZLA 2 haber anlatılır** (siteye 3 haber girse bile; en önemli 2'si seçilir, 3.'sü podcast metnine ve sondaki listeye alınmaz). **Renk kuralı:** Metin içinde `{{...}}` ile işaretli yerler **DEĞİŞKEN** (PDF'te kırmızı), işaretsiz yerler **SABİT** (siyah) metindir. Sabit cümleler her gün aynen kalır; yalnızca kırmızılar yeniden yazılır. Haberleri anlatan paragraflar (kaynak adıyla) günün haberlerinden yazılır.
 
 ```
 # Makine Dairesi Yapay Zekada Bugün · {{GG Ay GünAdı}} (günlük brief)
@@ -47,7 +47,7 @@ Makine dairesinde yapay zekada bugünkü gelişmeleri aktardık. {{Bir sonraki b
 ```
 
 Notlar:
-- Toplam ~600–720 kelime (≈5 dk). Zaman damgası: başlıktan önceki kelime sayısı ÷ 145 × 60 sn.
+- Toplam ~550–650 kelime (≈4–4,5 dk; kategori başına 2 haber). Zaman damgası: başlıktan önceki kelime sayısı ÷ 145 × 60 sn.
 - "Bölüm açıklaması", başlık önerisi ve "Durum/Not" satırları dosyaya yazılmaz (kullanıcı biçimi yalnızca yukarıdakileri içerir). Eksik kategori vb. uyarılar görev özetinde ve e-posta gövdesinde söylenir.
 - PDF üretimi: `python3 -I scripts/brief_pdf.py podcast/gunluk/GGGG-AA-GG.md`.
 
