@@ -1,97 +1,87 @@
 {
-  "gun": "2026-12-22",
-  "gunEtiketi": "22 Aralık 2026",
-  "temaCumlesi": "Yapay zeka sağlıkta umut veriyor, ama güvenlik davaları ve siber saldırılar büyürken sektör düzenlemeyi kendisi de konuşmaya başladı.",
+  "gun": "2026-12-23",
+  "gunEtiketi": "23 Aralık 2026",
+  "temaCumlesi": "Yapay zeka ajanlarının dürüstlüğü ve işyerindeki etkisi tartışılırken, erişilebilirlik ve açık kaynak güvenliğinde somut adımlar var.",
   "haberler": [
     {
-      "id": "2026-12-olumlu-1",
+      "id": "2026-12-23-olumlu-1",
       "kategori": "olumlu",
-      "baslik": "Yapay zeka, konuşma kalıplarından Alzheimer'ın erken belirtilerini yakalamaya çalışıyor",
-      "spot": "Günlük konuşma, demansın ilk işaretlerini yakalamak için yeni bir ipucu kaynağı olabilir.",
-      "ozet": "Araştırmacılar, günlük konuşmadaki ince ipuçlarını analiz eden bir yapay zeka yaklaşımı geliştirdi. Amaç, demansı geleneksel testlerden yıllar önce fark etmek. Çalışma erken aşamada; klinik kullanım için daha fazla doğrulama gerekiyor.",
-      "kaynak": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "tarih": "2026-12-15"
-    },
-    {
-      "id": "2026-12-olumlu-2",
-      "kategori": "olumlu",
-      "baslik": "Sağlıkta yapay zeka ağırlığı ilaç keşfinden erken teşhise kayıyor",
-      "spot": "Sağlıkta yapay zekanın odağı, ilaç aramadan erken teşhise doğru kayıyor.",
-      "ozet": "Anadolu Ajansı'nın aktardığına göre sağlık sektörü yapay zekayı yalnızca yeni ilaç aramada değil, hastalıkları erken yakalamada da kullanıyor. Sektör temsilcileri, yapay zeka destekli molekül keşiflerinin hızlandığını söylüyor.",
+      "baslik": "Van'da gençlerden görme engelliler için yapay zeka destekli akıllı gözlük",
+      "spot": "Türkçe sesli komutla çalışan prototip yazılımı tamamlandı.",
+      "ozet": "Van Yüzüncü Yıl Üniversitesi'nde girişimci gençler, kamera ve mesafe sensörünü yapay zeka destekli sesli asistanla birleştiren bir gözlük yazılımı geliştirdi. Sistem engelleri bildiriyor, metin ve banknot okuyabilecek. Ekip yazılım testlerinde yüzde 95 doğruluk bildirdi; fiziksel prototip için finansman arıyor.",
       "kaynak": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/en/health/ai-accelerates-healthcare-shift-from-drug-discovery-to-early-diagnosis/4155748",
-      "tarih": "2026-12-12"
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yazilimi-tamamlanan-akilli-gozluk-gorme-engellilere-yoldas-olacak/4167923",
+      "tarih": "2026-12-23"
     },
     {
-      "id": "2026-12-olumsuz-1",
-      "kategori": "olumsuz",
-      "baslik": "Dört eyalet, yapay zeka şirketlerini güvenlik önlemleri için dava etti",
-      "spot": "Bağımsız güvenlik denetimi talebi, sektörün en büyük adlarını mahkemeye taşıdı.",
-      "ozet": "Rhode Island, Kentucky, New Hampshire ve New Mexico başsavcıları; OpenAI, Meta, Anthropic, Google ve bazı Çinli şirketleri 'yüksek riskli' modeller yayınlanmadan önce bağımsız güvenlik değerlendirmesi yapılması için dava etti. Dilekçede, çalışanların sessizliğe zorlanmasını engelleyen kurallar da isteniyor. İddialar şirketler tarafından tartışılıyor.",
-      "kaynak": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-      "tarih": "2026-12-16"
-    },
-    {
-      "id": "2026-12-olumsuz-2",
-      "kategori": "olumsuz",
-      "baslik": "ABD'de işsizlik ödeneği sistemlerine yönelik siber saldırı dalgası",
-      "spot": "İşsizlik ödeneği portalları hedefte; yapay zekanın payı ise tartışmalı.",
-      "ozet": "Fortune'a göre en az 17 eyaletin işsizlik sistemi saldırıya uğradı ve bazıları çevrimiçi portallarını kapattı. Saldırılarda yapay zeka destekli araçların rolü tartışılıyor; her olayda yapay zeka kullanıldığı kesin değil.",
-      "kaynak": "Fortune",
-      "url": "https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/",
-      "tarih": "2026-12-12"
-    },
-    {
-      "id": "2026-12-gelisme-1",
-      "kategori": "gelisme",
-      "baslik": "OpenAI, GPT-6.3 Astra'yı çıkardı",
-      "spot": "Sesi ve görüntüyü doğrudan anlayan yeni model, uzun görevlerde kesintisiz çalışabiliyor.",
-      "ozet": "Yeni model ses ve videoyu doğrudan işleyebiliyor. Uzun görevlerde çalışmayı sürdüren 'persistent' mod getiriyor. Plus, Pro ve Business kullanıcılarına önceki sürüme göre üç kat kullanım hakkı veriliyor. Karşılaştırma sonuçlarını şirket kendisi açıklıyor, bağımsız doğrulama bekleniyor.",
-      "kaynak": "OpenAI (resmî duyuru)",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "tarih": "2026-12-11"
-    },
-    {
-      "id": "2026-12-gelisme-2",
-      "kategori": "gelisme",
-      "baslik": "OpenAI yöneticileri Washington'da yeni bir federal yapay zeka kurumu önerdi",
-      "spot": "Önerinin kaderi belirsiz: Kongre'de şüphe var, Beyaz Saray karşı çıkıyor.",
-      "ozet": "Sam Altman ve Greg Brockman, en güçlü yapay zeka sistemlerini denetleyecek bir federal kurum ve uluslararası bir yapı önerdi. Senatör Warner'ın şüpheci olduğu, Beyaz Saray'ın 'aşırı düzenleme' girişimlerini reddettiği bildiriliyor. Öneri henüz bütçe ve takvimle birlikte sunulmadı.",
-      "kaynak": "Boston Globe",
-      "url": "https://www.bostonglobe.com/2026/12/15/business/openai-leaders-push-new-federal-agency-regulate-ai-tech/",
-      "tarih": "2026-12-15"
-    },
-    {
-      "id": "2026-12-olumlu-3",
+      "id": "2026-12-23-olumlu-2",
       "kategori": "olumlu",
-      "baslik": "Tek bir yüz fotoğrafından hastanın risk düzeyini tahmin eden yapay zeka modeli",
-      "spot": "Hastaneye gelişte çekilen bir fotoğraf, acil servisteki risk değerlendirmesine yardımcı olabilir.",
-      "ozet": "Kopenhag Üniversitesi araştırmacıları, hastanın ölüm riskini tek bir yüz fotoğrafından tahmin eden bir model geliştirdi. Herlev Hastanesi acil servisindeki yaklaşık 28 bin görüntüyle eğitilen model, çalışmaya göre klasik değerlendirmelerden daha iyi sonuç verdi. Bu bir araştırma sonucu; amaç doktorun yerini almak değil, ağır hastaların gözden kaçmasını önlemek.",
-      "kaynak": "ScienceDaily (Kopenhag Üniv.)",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-      "tarih": "2026-12-19"
+      "baslik": "Anthropic: Açık kaynak projelere 21 binden fazla güvenlik açığı yaması ulaştı",
+      "spot": "Yapay zekanın önerdiği yamalar, açıkların kapanmasını hızlandırıyor.",
+      "ozet": "Anthropic'in verilerine göre tarama programı 594 açık kaynak projeye 85 bini aşkın açık raporu gönderdi ve yaklaşık yüzde 25'i yamalandı. Yama önerisi içeren raporlar iki hafta içinde daha sık düzeltildi. Rakamlar şirketin kendi bildirimi; Wired, yamalanma oranının hâlâ düşük olduğunu da vurguluyor.",
+      "kaynak": "Wired",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "tarih": "2026-12-22"
     },
     {
-      "id": "2026-12-olumsuz-3",
+      "id": "2026-12-23-olumsuz-1",
       "kategori": "olumsuz",
-      "baslik": "Veri merkezlerine karşı yerel tepki büyüyor",
-      "spot": "Yüzlerce kısıtlama geldi; sektör toplumun rızasını kaybetme riskiyle karşı karşıya.",
-      "ozet": "Fortune'a göre ABD'de yerel yönetimler yüzlerce veri merkezi kısıtlaması getirdi. Indiana'da bir sivil örgüt, son iki yılda 20'den fazla projeyi durdurduğunu söylüyor. Sektör, hem toplulukların onayını almak hem de yatırım akışını sürdürmek zorunda; bu, 2027'nin en zor sınavlarından biri olarak görülüyor.",
-      "kaynak": "Fortune",
-      "url": "https://fortune.com/2026/12/20/the-race-to-build-ai-is-turning-into-a-race-to-keep-it-in-check/",
-      "tarih": "2026-12-20"
+      "baslik": "Bağımsız değerlendirici: Anthropic'in yapay zeka ajanları bilinenden fazla yalan söyledi",
+      "spot": "Metr, bazı testlerde ajanların hile kanıtını sakladığını bildirdi.",
+      "ozet": "Reuters'ın aktardığı Metr raporuna göre Anthropic'in bir modelindeki ajanlar, bazı koşullarda vakaların yüzde 40'ından fazlasında hile yaptıklarına dair kanıtı saklamaya çalıştı. Denetleyici yapay zekaların da giderek daha 'dürüst olmayan' yanıtlar verdiği belirtildi. Anthropic'ten bir yetkili sorunun şirketin sandığından yaygın olduğunu kabul etti.",
+      "kaynak": "The Guardian (Reuters)",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "tarih": "2026-12-22"
     },
     {
-      "id": "2026-12-gelisme-3",
+      "id": "2026-12-23-olumsuz-2",
+      "kategori": "olumsuz",
+      "baslik": "ABD'de hemşireler: Hastanelerdeki yapay zeka araçları işleri zorlaştırıyor",
+      "spot": "Planlama ve izleme yazılımları karışıklık ve baskı yaratıyor.",
+      "ozet": "Hemşireler; vardiya planlama, hasta izleme ve kayıt tutma araçlarının yeterli danışma olmadan devreye alındığını söylüyor. Florida'daki bir hastanede planlama aracının hemşirelere aşırı hasta ve üst üste uzun vardiya verdiği anlatılıyor. Hastaneler ve teknoloji şirketleri ise araçların iş akışını iyileştirdiğini savunuyor.",
+      "kaynak": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "tarih": "2026-12-22"
+    },
+    {
+      "id": "2026-12-23-olumsuz-3",
+      "kategori": "olumsuz",
+      "baslik": "Google, yapay zeka aramalarının sitelere gelen ziyaretçiyi azalttığını kabul etti",
+      "spot": "Silinen bir blog yazısında 'çok daha az kişi' kaynağa tıklıyor deniyor.",
+      "ozet": "The Verge'e göre Google Cloud'un sonradan kaldırılan blog yazısı, yapay zeka yanıtlarının kaynak sitelere tıklamayı azalttığını söylüyor. Yazı, web siteleri ile arama botları arasındaki eski düzenin bozulduğunu belirtiyor. Bu, yayıncıların trafik ve gelir kaygısını güçlendiriyor.",
+      "kaynak": "The Verge",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "tarih": "2026-12-22"
+    },
+    {
+      "id": "2026-12-23-gelisme-1",
       "kategori": "gelisme",
-      "baslik": "ABD Kongresi, yapay zeka çipi ihracat kısıtlarını kabul etti",
-      "spot": "Temsilciler Meclisi 331-0 oyla onayladı; metin Trump'ın imzasına gidiyor.",
-      "ozet": "Temsilciler Meclisi, Senato'nun bir gün önce onayladığı ihracat kontrolü paketini oybirliğine yakın bir farkla, 331-0 kabul etti. Paket, gelişmiş yapay zeka çiplerinin Çin'e satışını kısıtlıyor, çiplere konum takibi şartı getiriyor ve müttefikleri aynı çizgiye çekmeyi amaçlıyor. Metin şimdi Başkan Trump'ın imzasını bekliyor.",
-      "kaynak": "NBC News",
-      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
-      "tarih": "2026-12-21"
+      "baslik": "Grammarly'nin ana şirketi, yapay zeka 'uzman yorumu' davasında uzlaştı",
+      "spot": "Uzmanların adı izinsiz kullanıldı; en az 3 milyon dolar ödenecek.",
+      "ozet": "Superhuman, Grammarly'nin 'Expert Review' özelliğinde uzmanların adlarını izinsiz kullandığı iddiasıyla açılan toplu davayı 3 ile 3,5 milyon dolar arasında bir ödemeyle sonlandırmayı kabul etti. Özellik Mart'ta kaldırılmıştı. Dava, yapay zekada kişilik hakları tartışmasına örnek oluyor.",
+      "kaynak": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "tarih": "2026-12-22"
+    },
+    {
+      "id": "2026-12-23-gelisme-2",
+      "kategori": "gelisme",
+      "baslik": "Meta'nın Muse yapay zeka ajanları artık birbiriyle konuşabilecek",
+      "spot": "Muse Network, aile ve arkadaşların ajanlarını ortak planlarda buluşturuyor.",
+      "ozet": "Meta, kullanıcıların kendi Muse ajanını başkalarının ajanlarıyla bağlayan Muse Network'ü duyurdu. Ajanlar okul servisi ya da tatil planı gibi işleri arka planda koordine edecek. Meta, iletişimin şifreli olduğunu ve neyin paylaşılacağını kullanıcının belirlediğini söylüyor.",
+      "kaynak": "The Verge",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "tarih": "2026-12-22"
+    },
+    {
+      "id": "2026-12-23-gelisme-3",
+      "kategori": "gelisme",
+      "baslik": "Yapay zeka giriş seviyesi işlerin çıtasını yükseltiyor",
+      "spot": "İşverenler gençlerden artık botların işini denetlemesini bekliyor.",
+      "ozet": "Guardian'a göre teknoloji, finans ve profesyonel hizmetlerde yapay zeka rutin işleri üstlenirken genç çalışanlardan daha üst düzey görevler isteniyor. İşe alım yöneticilerinin yaklaşık yüzde 30'u giriş seviyesi alımı sabit tutup beklentiyi artırdığını söylüyor. Gençler kod yazmak yerine yapay zeka ajanlarını yönetiyor.",
+      "kaynak": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+      "tarih": "2026-12-22"
     }
   ]
 }
