@@ -44,6 +44,9 @@ Merhaba, ben Halil İbrahim Ciğer. Makine Dairesi: Yapay Zekada Bugün'ün konu
 **[25:00 Kapanış, 1 dk]** (sunucu)
 Konuğumuza teşekkür ederiz. Konuşulanlarla ilgili kaynaklar bölüm açıklamasında. Yarın günlük briefte görüşmek üzere.
 
+## PERŞEMBE SABAHI OTOMATİK HAZIRLIK
+Görev her Perşembe 08:00'de bu akışa göre `podcast/konuklu/GGGG-AA-GG-hazirlik.md` dosyasını yazar (konu önerisi + yedekler, açılış/kapanış, o haftanın haberlerine bağlı 10–12 soru, kaynaklı haber bağlamı; konuk adı/biyografisi uydurulmaz, `{{KONUK}}` kalır), PDF'ini üretip `introvertist1@gmail.com` ve `hc685@georgetown.edu` adreslerine mail atar. Konuk dosyası önceden varsa ezilmez.
+
 ## KURALLAR
 - Konuğun söylediği iddialar konuğa atfedilir; doğrulanamayan rakam yayına alınmaz ya da "konuğumuzun tahmini" diye belirtilir.
 - Konu başlığı, brief günlerinin dili gibi sade tutulur; terimler açıklanır.

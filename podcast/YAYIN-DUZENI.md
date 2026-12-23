@@ -32,6 +32,7 @@ Haftada 1 konuklu bölüm + 4 günlük brief. **Hafta sonu yayın ve site günce
 
 - Konuk günü **Perşembe**. Konuk uygun değilse konuklu bölüm başka bir güne kayar ve o gün brief yapılır.
 - Site güncellemesi **otomatik yayınlanır** (PR onayı yok). Metinler `podcast/gunluk/` altında sabah hazır olur; kayıt 12.00'den önce yapılır.
+- **Her hafta içi sabah (Pzt–Cuma) metnin PDF'i `introvertist1@gmail.com` ve `hc685@georgetown.edu` adreslerine mail atılır.** Pzt/Sal/Çar/Cuma: günlük brief PDF'i. Perşembe: o güne özel konuklu bölüm hazırlık metni (`podcast/konuklu/GGGG-AA-GG-hazirlik.md`: konu önerisi, açılış/kapanış, haberlere bağlı sorular; konuk adı konuk belli olana kadar yer tutucu) PDF'i. PDF: `python3 -I scripts/brief_pdf.py <dosya.md>`.
 - Pazartesi sabahı, Cuma'dan sonraki haberler (Cuma–Pazartesi arası) tek günde taranır; arşivde Cuma'nın seti saklanır.
 - Brief metinleri `podcast/gunluk/YYYY-AA-GG.md`, konuklu bölüm hazırlıkları `podcast/konuklu/` altında tutulur.
 

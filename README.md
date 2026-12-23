@@ -13,7 +13,8 @@ Hafta içi (Pzt–Cum) her sabah **08:00 (İstanbul)** Claude masaüstü uygulam
 1. Önceki günün haberlerini `data/arsiv/GGGG-AA-GG.json` olarak arşive alır, `data/arsiv/index.json` yenilenir (`python3 -I scripts/haber_topla.py --arsivle`). Site altındaki **Arşiv** bağlantısı (`arsiv.html`) bu günleri gösterir.
 2. `scripts/kaynaklar.json` akışlarını ve web aramasını tarar, 9 haber seçer (kategori başına 3), tüm linkleri açıp doğrular. Arşivdeki haberler tekrar seçilmez.
 3. `data/haberler.json` (tek kaynak) güncellenir; Konuk günü (Perşembe) hariç günlük brief metni `podcast/gunluk/GGGG-AA-GG.md` yazılır.
-4. Kontroller geçerse doğrudan `main`'e commit edilip push edilir; **PR onayı yoktur, yayın otomatiktir** (23 Aralık 2026'dan itibaren). Sorun çıkarsa `git revert` ile geri alınır. Uygulama açık ve bilgisayar uyanık olmalı.
+4. Her hafta içi sabah metnin PDF'i `introvertist1@gmail.com` ve `hc685@georgetown.edu` adreslerine mail atılır (Perşembe: konuklu bölüm hazırlık metni).
+5. Kontroller geçerse doğrudan `main`'e commit edilip push edilir; **PR onayı yoktur, yayın otomatiktir** (23 Aralık 2026'dan itibaren). Sorun çıkarsa `git revert` ile geri alınır. Uygulama açık ve bilgisayar uyanık olmalı.
 
 Elle çalıştırma: `python3 -I scripts/haber_topla.py --llm-yok` (adaylar), `--arsivle` (arşive al), `--arsiv-urller` (arşivdeki linkler).
 `ANTHROPIC_API_KEY` tanımlıysa betik seçim/özeti kendisi de yapabilir (şu an kullanılmıyor).
