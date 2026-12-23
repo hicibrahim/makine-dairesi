@@ -163,19 +163,25 @@
     geri.onclick = geriGit;
     ileri.onclick = ileriGit;
 
-    // Fare tekeri / dokunmatik yüzey: her hareket sıradaki kartı getirir (sonsuz döngü)
-    let sonOlay = 0, sonDelta = 0, sonAdim = 0;
+    // Fare tekeri / dokunmatik yüzey: bir kaydırma hareketi = bir kart.
+    // Hareket, tekerlek olayları 250 ms'den uzun süre kesilince biter; sönümlenen ivme
+    // (inertia) olayları aynı harekete sayılır. Yeni hareket ancak durup yeniden başlayınca
+    // ya da ivmelenmede belirgin bir sıçrama olunca yeni kart getirir.
+    const DURGUN_MS = 250;
+    let sonOlay = 0, sonDelta = 0, sonAdim = 0, hareketAdim = false;
     band.addEventListener("wheel", (e) => {
       e.preventDefault();
       if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
       const simdi = Date.now();
       const d = Math.abs(e.deltaY);
-      const aralik = simdi - sonOlay;
-      const artiyor = d >= sonDelta * 0.98; // sönümlenen ivme (inertia) olaylarını eler
+      const yeniHareket = simdi - sonOlay > DURGUN_MS;
+      const sicrama = d >= 20 && d > sonDelta * 2; // hareket sürerken yeniden güçlü itme
       sonOlay = simdi;
       sonDelta = d;
-      if (d < 4 || kilit || simdi - sonAdim < GECIS_MS + 100) return;
-      if (aralik > 120 || artiyor) {
+      if (yeniHareket) hareketAdim = false;
+      if (d < 4 || kilit) return;
+      if (!hareketAdim || (sicrama && simdi - sonAdim > GECIS_MS + 250)) {
+        hareketAdim = true;
         sonAdim = simdi;
         ileriGit();
       }
