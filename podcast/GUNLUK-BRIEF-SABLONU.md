@@ -10,39 +10,46 @@
 
 ---
 
-## METİN
+## METİN BİÇİMİ (kullanıcının onayladığı biçim, 23 Aralık 2026 örneği: `podcast/gunluk/2026-12-23.md`)
+**Renk kuralı:** Metin içinde `{{...}}` ile işaretli yerler **DEĞİŞKEN** (PDF'te kırmızı), işaretsiz yerler **SABİT** (siyah) metindir. Sabit cümleler her gün aynen kalır; yalnızca kırmızılar yeniden yazılır. Haberleri anlatan paragraflar (kaynak adıyla) günün haberlerinden yazılır.
 
-**[0:00 Açılış, 20 sn]**
-Merhaba, ben Halil İbrahim Ciğer. Makine Dairesi: Yapay Zekada Bugün'e hoş geldiniz. Bugün {{GÜN ADI}}, {{GG AY}}. Yapay zekadaki gelişmeleri üç kısa başlıkta, beş dakikada topluyoruz: neler iyi gitti, neler endişe verdi, neler değişiyor.
+```
+# Makine Dairesi Yapay Zekada Bugün · {{GG Ay GünAdı}} (günlük brief)
 
-**[0:20 Günün cümlesi, 15 sn]**
-Günün özeti tek cümlede: {{TEMA}}.
+{{Günün tek cümlelik teması / sloganı}}
 
-**[0:35 Bugünün başlıkları, 20 sn]**
-Bugün gündemde şunlar var: {{3–4 başlığı tek cümlede say}}. Hepsinin başlıkları ve kaynakları bölüm açıklamasında.
+Makine Dairesi'ne hoş geldiniz. Ben İbrahim. {{Tarih + "üç kısa başlıkta, birkaç dakikada özetliyoruz" gibi 1–2 cümlelik güncel açılış}} Bugünün başlıkları şöyle:
 
-**[0:55 OLUMLU, ~1,2 dk]**
-İyi haberlerle başlayalım.
-{{OLUMLU_1: kaynak adı + ne oldu → neden önemli, 3–4 cümle}}
-{{OLUMLU_2: 2–3 cümle}}
+{{Bugünün 8–9 haberinin başlıklarını 2–3 gruplu tek paragrafta say, ; ile ayır}} Detaylara inelim:
 
-**[1:50 OLUMSUZ, ~1,2 dk]**
-Şimdi dikkat isteyen tarafa bakalım.
-{{OLUMSUZ_1}}
-{{OLUMSUZ_2}}
+**[0:00 OLUMLU]**            ← başlık satırı: **[zaman BAŞLIK]**, mavi kalın çıkar; zaman = önceki kelime sayısı ÷ 145 dk
+İyi haberlerle başlayalım.                         (SABİT)
+<haber paragrafları: en önemli 1–2 haber 4–6 cümle, kalan haber 1–2 cümle; her birinde kaynak adı sesli geçer>
+{{Bölüm sonu yorumu: bu haberler bize ne gösteriyor, 1–2 cümle}}
 
-**[3:05 GELİŞMELER, ~1,2 dk]**
-Ne iyi ne kötü, ama izlemeye değer olanlar.
-{{GELISME_1}}
-{{GELISME_2}}
+**[0:00 OLUMSUZ]**
+Şimdi madalyonun diğer yüzüne çevirelim yüzümüzü.   (SABİT)
+<haber paragrafları>
+{{Bölüm sonu yorumu}}
 
-**[4:20 "Sana ne?", 25 sn]**
-Bunun gündelik hayatta karşılığı ne? {{tek pratik çıkarım}}.
+**[0:00 GELİŞMELER]**
+Ne iyi ne kötü, ama izlemeye değer olanlar.         (SABİT)
+<haber paragrafları>
+{{Bölüm sonu yorumu / "Gündelik hayattaki karşılığı" çıkarımı}}
 
-**[4:45 Kapanış, 15 sn]**
-Haberlerin kaynak linkleri bölüm açıklamasında. Yarın aynı saatte görüşmek üzere.
+**[0:00 Kapanış]**
+Makine dairesinde yapay zekada bugünkü gelişmeleri aktardık. {{Bir sonraki bölüme gönderme: Perşembe → "Yarın konuklu bölümde görüşmek üzere." gibi}} Dinlediğiniz için teşekkürler. Tekrar görüşmek üzere hoşçakalın.   (kırmızı cümle dışındakiler SABİT)
 
 ---
+
+## Bugünün haberleri (sitedeki başlıklar)
+**Olumlu** / **Olumsuz** / **Gelişmeler** altında: - Başlık — Kaynak: link
+```
+
+Notlar:
+- Toplam ~600–720 kelime (≈5 dk). Zaman damgası: başlıktan önceki kelime sayısı ÷ 145 × 60 sn.
+- "Bölüm açıklaması", başlık önerisi ve "Durum/Not" satırları dosyaya yazılmaz (kullanıcı biçimi yalnızca yukarıdakileri içerir). Eksik kategori vb. uyarılar görev özetinde ve e-posta gövdesinde söylenir.
+- PDF üretimi: `python3 -I scripts/brief_pdf.py podcast/gunluk/GGGG-AA-GG.md`.
 
 ## YAZIM VE OKUMA KURALLARI
 - Kısa cümleler; bir cümlede tek fikir. Teknik terimi ilk geçtiği yerde bir cümleyle açıkla.
