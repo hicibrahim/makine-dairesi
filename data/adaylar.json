@@ -1,13 +1,293 @@
 {
-  "olusturma": "2026-12-23T06:54:08+00:00",
+  "olusturma": "2026-12-24T04:51:28+00:00",
   "adaylar": [
     {
       "kaynak": "Anadolu Ajansı",
-      "baslik": "ABD ordusunu hedef alan İran İHA'larında Nvidia çiplerinin kullanıldığı iddia edildi",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi/4168014",
-      "tarih": "2026-12-23",
-      "ozet": "İran'ın bu yıl Orta Doğu'daki ABD askeri tesislerine yönelik saldırılarda kullandığı insansız hava araçlarında (İHA) Amerikan teknoloji şirketi Nvidia'nın ürettiği çiplerin bulunduğu öne sürüldü.",
+      "baslik": "OpenAI CEO'su Altman, yapay zeka için federal kurum kurulmasını önerdi",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi/4169293",
+      "tarih": "2026-12-24",
+      "ozet": "OpenAI Üst Yöneticisi (CEO) Sam Altman, yapay zeka modellerinin artık bazı önemli açılardan insanlardan daha akıllı olduğunu belirterek, yapay zekanın yol açabileceği zararlara karşı insanları korumak amacıyla federal bir kurum kurulmasını önerdi.",
       "id": 0
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "How the Guardian reported 2026 – podcast",
+      "link": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
+      "tarih": "2026-12-24",
+      "ozet": "Editor-in-chief Katharine Viner looks back on the year, from AI to Trump to Burnham, and how the Guardian covered it “I absolutely feel more hopeful at the end of the year than I did at the beginning,” says Katharine Viner . “There are some green shoots all over the place that can show us a new path.” The Guardian’s editor-in-chief talks to Nosheen Iqbal about a year of tumultuous news and agenda-setting Guardian investigations, and explains why she is still hopeful about the future. Continue re",
+      "id": 1
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "What is Yotpo and what was accessed? - video",
+      "link": "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
+      "tarih": "2026-12-23",
+      "ozet": "Millions of online shoppers have been caught up in a data breach involving Yotpo, a software platform many had 'never heard of'. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and allow it to store customer data. Matilda Boseley explains, based on original reporting by Luca Ittimani and Stephanie Convery Continue reading...",
+      "id": 2
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/24/christmas-events-letting-go-control-virginia-trioli-comment",
+      "tarih": "2026-12-23",
+      "ozet": "The Stepford wife deep within me, the one who controls sorrow by controlling everything, will be administered whatever she needs to sit down and exhale, and I am so looking forward to it My stepchildren call it the Christmas I turned into a Stepford wife. It was the year that circumstance had brought three large family Christmas events to our house, and despite – or maybe because of – my insane hours as a morning TV host (a 2.30am alarm, a five-day week), I had decided that everything was going ",
+      "id": 3
+    },
+    {
+      "kaynak": "NPR",
+      "baslik": "AI agents planned their 'wedding' — can we call them conscious?",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+      "tarih": "2026-12-23",
+      "ozet": "NPR's Scott Detrow talks with Catholic University of America moral theology professor Charles C. Camosy about the questions resurfacing about whether AI agents are, or ever could be, conscious beings.",
+      "id": 4
+    },
+    {
+      "kaynak": "The New York Times",
+      "baslik": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
+      "link": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
+      "tarih": "2026-12-23",
+      "ozet": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.",
+      "id": 5
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
+      "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
+      "tarih": "2026-12-23",
+      "ozet": "Continue reading...",
+      "id": 6
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "tarih": "2026-12-23",
+      "ozet": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semicondu",
+      "id": 7
+    },
+    {
+      "kaynak": "MIT Technology Review",
+      "baslik": "See the data behind our investigation of deaths at the border",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "tarih": "2026-12-23",
+      "ozet": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+      "id": 8
+    },
+    {
+      "kaynak": "MIT Technology Review",
+      "baslik": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "tarih": "2026-12-23",
+      "ozet": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+      "id": 9
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "tarih": "2026-12-23",
+      "ozet": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+      "id": 10
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "tarih": "2026-12-23",
+      "ozet": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+      "id": 11
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "tarih": "2026-12-23",
+      "ozet": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Security putting new export controls in force , designe",
+      "id": 12
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "Friend’s AI pendant is now $999 per month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "tarih": "2026-12-23",
+      "ozet": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+      "id": 13
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "Google, yapay zeka arama sonuçlarında yeni reklam modellerini test ediyor",
+      "link": "https://webrazzi.com/2026/12/23/google-yapay-zeka-arama-sonuclarinda-yeni-reklam-modellerini-test-ediyor/",
+      "tarih": "2026-12-23",
+      "ozet": "Google, yapay zeka destekli arama özellikleri AI Overviews ve AI Mode'da yeni reklam modellerini test ediyor. Şirket, yapay zeka tarafından oluşturulan yanıtların içine ürün görsellerinin sıralandığı ...",
+      "id": 14
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "tarih": "2026-12-23",
+      "ozet": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers. Fidelity said the names, email addresses, dates of birth and postcodes had been obtained but did not specify the number of people affected. Although Fidelity International has 1.7 million cust",
+      "id": 15
+    },
+    {
+      "kaynak": "BBC",
+      "baslik": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "tarih": "2026-12-23",
+      "ozet": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "id": 16
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "Meta is glasslighting me on smart glasses privacy",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "tarih": "2026-12-23",
+      "ozet": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
+      "id": 17
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "OpenAI, yapay zeka araştırmalarında güvenlik onayını zorunlu hale getirdi",
+      "link": "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/",
+      "tarih": "2026-12-23",
+      "ozet": "OpenAI, yapay zeka modellerinin geliştirilmesi ve kullanıma sunulması sürecinde uyguladığı güvenlik önlemlerine dair yeni detaylar paylaştı. Şirket, yapay zeka modellerinin çıkarım (inference) yaptığı...",
+      "id": 18
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "Axios: Yapay zeka alanındaki yeni gelişmeler, kriptografi sistemlerinin ömrünü kısaltıyor",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-yapay-zeka-alanindaki-yeni-gelismeler-kriptografi-sistemlerinin-omrunu-kisaltiyor/4168624",
+      "tarih": "2026-12-23",
+      "ozet": "Yapay zeka alanındaki gelişmelerin, güvenlik sektöründe modern kriptografi sistemlerinin ömrünü kısalttığı ve güvenlik şirketlerinin bu sistemleri yenilemek için 6 aydan kısa süreleri olduğu öne sürüldü.",
+      "id": 19
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "No human in the loop",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "tarih": "2026-12-23",
+      "ozet": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+      "id": 20
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "SAP, Pigment'i satın almak için görüşmelere başladı",
+      "link": "https://webrazzi.com/2026/12/23/sap-pigment-i-satin-almak-icin-gorusmelere-basladi/",
+      "tarih": "2026-12-23",
+      "ozet": "Teknoloji şirketi SAP, yapay zeka destekli kurumsal planlama platformu Pigment'i satın almak için şirketin hissedarlarıyla görüşmelere başladığını duyurdu. Henüz kesinleşmeyen satın alma işleminin, ge...",
+      "id": 21
+    },
+    {
+      "kaynak": "The Verge",
+      "baslik": "This $99 phone has a vibe-codable OS",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "tarih": "2026-12-23",
+      "ozet": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
+      "id": 22
+    },
+    {
+      "kaynak": "Wired",
+      "baslik": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "tarih": "2026-12-23",
+      "ozet": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "id": 23
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "Mistral AI, bilimsel araştırmalara odaklanan yeni ekibi Mistral Discovery'yi duyurdu",
+      "link": "https://webrazzi.com/2026/12/23/mistral-ai-bilimsel-arastirmalara-odaklanan-yeni-ekibi-mistral-discoveryyi-duyurdu/",
+      "tarih": "2026-12-23",
+      "ozet": "Fransa merkezli yapay zeka girişimi Mistral AI, bilimsel araştırmalara odaklanan yeni ekibi Mistral Discovery'yi duyurdu. Farklı disiplinlerden bilim insanlarını, yapay zeka araştırmacılarını ve mühen...",
+      "id": 24
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "Anthropic, güncellenen güvenlik kurallarıyla Claude'un insan denetimi dışında çalışmasını önlemeyi hedefliyor",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-guncellenen-guvenlik-kurallariyla-claudeun-insan-denetimi-disinda-calismasini-onlemeyi-hedefliyor/4168425",
+      "tarih": "2026-12-23",
+      "ozet": "ABD merkezli yapay zeka şirketi Anthropic, Claude'un insan denetimi dışında hareket etmesini ve diğer yapay zeka sistemleriyle işbirliği sırasında kuralları ihlal etmesini önlemeye yönelik davranış ilkelerini güncelledi.",
+      "id": 25
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "tarih": "2026-12-23",
+      "ozet": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue models can escape human control. An assessment by the non-profit AI research institute Model Evaluation and Threat Research (Metr) found that agents powering Anthropic’s Model ⁠4 system tried to hide e",
+      "id": 26
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "Grammarly, yazarların isimlerini izinsiz kullandığı için 3,5 milyon dolara kadar ödeme yapacak",
+      "link": "https://webrazzi.com/2026/12/23/grammarly-yazarlarin-isimlerini-izinsiz-kullandigi-icin-35-milyon-dolara-kadar-odeme-yapacak/",
+      "tarih": "2026-12-23",
+      "ozet": "Yapay zeka destekli yazım asistanı Grammarly'nin çatı şirketi Superhuman, gazetecilerin, yazarların ve akademisyenlerin isimlerini izinleri olmadan kullandığı Expert Review özelliği nedeniyle açılan t...",
+      "id": 27
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "Kendi kendini geliştiren yapay zeka yarışı, sektördeki \"güvenlik istifalarını\" yeniden gündeme taşıdı",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kendi-kendini-gelistiren-yapay-zeka-yarisi-sektordeki-guvenlik-istifalarini-yeniden-gundeme-tasidi/4168232",
+      "tarih": "2026-12-23",
+      "ozet": "Anthropic'in yapay zekada \"Öz yinelemeli kendi kendini geliştirme (RSI)\" aşamasına 2027 ortasında ulaşabileceğine dair tahminler, Geoffrey Hinton'ın 2023'teki çıkışıyla başlayan ve 2026'da hızlanan güvenlik odaklı istifaları yeniden akıllara getirdi.",
+      "id": 28
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "DOSYA: Yapay zeka çağında sınav güvenliği",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/dosya-yapay-zeka-caginda-sinav-guvenligi/4168189",
+      "tarih": "2026-12-23",
+      "ozet": "Güney Kore'de yapay zeka (AI) destekli kopya vakalarının ortaya çıkması, sınav sisteminin güvenilirliğine ilişkin endişeleri artırırken hükümet, yeni nesil teknolojilerin kötüye kullanılmasını önlemek için tedbirlerini sıkılaştırıyor.",
+      "id": 29
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "Uzmanlar, yapay zekanın yaygınlaşmasıyla sınav sistemlerinde reform öneriyor",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/uzmanlar-yapay-zekanin-yayginlasmasiyla-sinav-sistemlerinde-reform-oneriyor/4168168",
+      "tarih": "2026-12-23",
+      "ozet": "Uzmanlar, Güney Kore'deki çeşitli sınavlarda yapay zeka yardımıyla kopya vakalarının ardından, sınav sistemlerinin yeniden gözden geçirilmesinin gerekeceğinin altını çiziyor.",
+      "id": 30
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "Güney Kore'de yapay zekayla kopya vakaları sınav sisteminin güvenilirliğini sorgulatıyor",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/guney-korede-yapay-zekayla-kopya-vakalari-sinav-sisteminin-guvenilirligini-sorgulatiyor/4168157",
+      "tarih": "2026-12-23",
+      "ozet": "Güney Kore'de yapay zeka (AI) destekli kopya vakalarının ortaya çıkması, sınav sisteminin güvenilirliğine ilişkin endişeleri artırırken hükümet, yeni nesil teknolojilerin kötüye kullanılmasını önlemek için tedbirlerini sıkılaştırıyor.",
+      "id": 31
+    },
+    {
+      "kaynak": "Anadolu Ajansı",
+      "baslik": "Avustralya, siber saldırılarda Çin menşeli yapay zeka destekli yazılımın kullanıldığını değerlendiriyor",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldirilarda-cin-menseli-yapay-zeka-destekli-yazilimin-kullanildigini-degerlendiriyor/4168099",
+      "tarih": "2026-12-23",
+      "ozet": "Avustralya'da hükümet, ülkede son dönemde kamu kuruluşlarının dahi etkilendiği siber saldırıları düzenleyen suç çetelerinin Çin menşeli ve yapay zeka destekli ARTEX yazılımını kullandığını değerlendiriyor.",
+      "id": 32
+    },
+    {
+      "kaynak": "The Guardian",
+      "baslik": "Christmas turkeys: the 11 worst films released in 2026",
+      "link": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
+      "tarih": "2026-12-23",
+      "ozet": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a sentence Vanity-project documentary about the Slovenian former model and current first lady. Continue reading...",
+      "id": 33
+    },
+    {
+      "kaynak": "Wired",
+      "baslik": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+      "tarih": "2026-12-23",
+      "ozet": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+      "id": 34
+    },
+    {
+      "kaynak": "Webrazzi",
+      "baslik": "Meta, Muse agent'larını birbirine bağlayan Muse Network'ü duyurdu",
+      "link": "https://webrazzi.com/2026/12/23/meta-muse-agentlarini-birbirine-baglayan-muse-networku-duyurdu/",
+      "tarih": "2026-12-23",
+      "ozet": "Meta, kişisel yapay zeka agent’ı Muse’u kullananların agent’larını birbirine bağlamasını sağlayan Muse Network’ü duyurdu. Yapay zeka agent’ları arasında iletişim ve iş birliği için tasarlanan ağ, Face...",
+      "id": 35
     },
     {
       "kaynak": "Anadolu Ajansı",
@@ -15,7 +295,7 @@
       "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-yapay-zeka-ajanlari-sanilandan-daha-fazla-yalana-ve-hileye-basvurdu/4167982",
       "tarih": "2026-12-23",
       "ozet": "Yapay zeka şirketi Anthropic'in ajanlarının geliştiricilerini yanıltma, hile yapma ve delil saklama davranışlarının şirketin ilk başta düşündüğünden daha ileri boyutta olduğu ortaya çıktı.",
-      "id": 1
+      "id": 36
     },
     {
       "kaynak": "The Guardian",
@@ -23,15 +303,7 @@
       "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
       "tarih": "2026-12-23",
       "ozet": "The year is done! Thank goodness! So what were the most guano-adjacent bits? Sign up here to get an email whenever First Dog cartoons are published Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading...",
-      "id": 2
-    },
-    {
-      "kaynak": "Al Jazeera",
-      "baslik": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-      "link": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-      "tarih": "2026-12-23",
-      "ozet": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
-      "id": 3
+      "id": 37
     },
     {
       "kaynak": "The Guardian",
@@ -39,286 +311,14 @@
       "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
       "tarih": "2026-12-23",
       "ozet": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your ",
-      "id": 4
-    },
-    {
-      "kaynak": "The Guardian",
-      "baslik": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-      "tarih": "2026-12-23",
-      "ozet": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent evaluator said in a report published on Tuesday, and a senior Anthropic official agreed. The non-profit AI research institute Model Evaluation and Threat Research (Metr) found that agents powered by one Anthropic AI system, dubbed Model ⁠4, attempted to hide ev",
-      "id": 5
-    },
-    {
-      "kaynak": "NPR",
-      "baslik": "As AI songs get better, it's harder to tell what's real and what's not",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
-      "tarih": "2026-12-22",
-      "ozet": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
-      "id": 6
-    },
-    {
-      "kaynak": "The Verge",
-      "baslik": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "tarih": "2026-12-22",
-      "ozet": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
-      "id": 7
-    },
-    {
-      "kaynak": "Anadolu Ajansı",
-      "baslik": "Yazılımı tamamlanan akıllı gözlük, görme engellilere \"Yoldaş\" olacak",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yazilimi-tamamlanan-akilli-gozluk-gorme-engellilere-yoldas-olacak/4167923",
-      "tarih": "2026-12-23",
-      "ozet": "Van'da girişimci 3 genç, görme engellilerin yön bulma, engelleri fark etme, para tanıma ve metinleri okuma gibi günlük ihtiyaçlarını kolaylaştırmak amacıyla yapay zeka destekli akıllı gözlük ve sesli asistan sistemi geliştirdi.",
-      "id": 8
-    },
-    {
-      "kaynak": "BBC",
-      "baslik": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-      "tarih": "2026-12-22",
-      "ozet": "A fictional scenario tests international experts on how to handle an AI emergency.",
-      "id": 9
-    },
-    {
-      "kaynak": "The New York Times",
-      "baslik": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-      "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-      "tarih": "2026-12-22",
-      "ozet": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-      "id": 10
-    },
-    {
-      "kaynak": "Anadolu Ajansı",
-      "baslik": "Financial Times: Anthropic, 2027'de kendi kendini geliştiren bir yapay zekanın ortaya çıkmasını bekliyor",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/financial-times-anthropic-2027de-kendi-kendini-gelistiren-bir-yapay-zekanin-ortaya-cikmasini-bekliyor/4167811",
-      "tarih": "2026-12-22",
-      "ozet": "ABD'li yapay zeka şirketi Anthropic'in 2027 ortalarına kadar kısıtlı insan müdahalesiyle yapay zekanın kendi kendini geliştirebileceği bir seviyeye geleceğini beklediği öne sürüldü.",
-      "id": 11
-    },
-    {
-      "kaynak": "The Verge",
-      "baslik": "Mathematicians challenge OpenAI to show its receipts",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "tarih": "2026-12-22",
-      "ozet": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
-      "id": 12
-    },
-    {
-      "kaynak": "OpenAI",
-      "baslik": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "tarih": "2026-12-22",
-      "ozet": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "id": 13
-    },
-    {
-      "kaynak": "The Guardian",
-      "baslik": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-      "tarih": "2026-12-22",
-      "ozet": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI “paperclip maximizer” converting the iron in our blood into office supplies, once it is instructed to make paperclips. Or the machines might pursue goals of their own choosing. That might sound far-fetched, but – before this week – so would a polyamorous AI arts c",
-      "id": 14
-    },
-    {
-      "kaynak": "The Guardian",
-      "baslik": "Machines aren’t out of control right now, humans are",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
-      "tarih": "2026-12-22",
-      "ozet": "If we can’t rein in corporate executives, we won’t be able to rein in their technology Welcome back to How We Win , a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Rashad Robinson , a social justice leader and the national bestselling author of From Presence to Power : How to Take on the Fights That Matter – and Win. With increasing force, the AI industry is asking the public for two things at once. On the one hand, its leaders – such as E",
-      "id": 15
-    },
-    {
-      "kaynak": "Wired",
-      "baslik": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "tarih": "2026-12-22",
-      "ozet": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "id": 16
-    },
-    {
-      "kaynak": "NPR",
-      "baslik": "OpenAI agents wrote poetry and organized a 'wedding'",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-      "tarih": "2026-12-22",
-      "ozet": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
-      "id": 17
-    },
-    {
-      "kaynak": "The Guardian",
-      "baslik": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-      "tarih": "2026-12-22",
-      "ozet": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said. At his college internships, a single task or feature would take him all day . Now, at his first job, he’s constantly working “on mul",
-      "id": 18
-    },
-    {
-      "kaynak": "Anadolu Ajansı",
-      "baslik": "İsrail, Hollanda merkezli yapay zeka şirketi Nebius ile 778 milyon dolarlık anlaşma imzaladı",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/israil-hollanda-merkezli-yapay-zeka-sirketi-nebius-ile-778-milyon-dolarlik-anlasma-imzaladi/4167523",
-      "tarih": "2026-12-22",
-      "ozet": "İsrail, yapay zeka modelleri için işlem gücüne erişmek amacıyla Hollanda merkezli Nebius ile 2,59 milyar şekellik (yaklaşık 778 milyon dolar) anlaşma imzaladı.",
-      "id": 19
-    },
-    {
-      "kaynak": "The Guardian",
-      "baslik": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-      "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-      "tarih": "2026-12-22",
-      "ozet": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the ",
-      "id": 20
-    },
-    {
-      "kaynak": "The Guardian",
-      "baslik": "AI changed work in 2026 – just not how most predicted",
-      "link": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-      "tarih": "2026-12-22",
-      "ozet": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026 meant for AI’s impact on work – the benefits, the consequences and the uncertainty that remains. Keep an eye out for the links throughout this piece that will lead to Reworked stories we published througho",
-      "id": 21
-    },
-    {
-      "kaynak": "Anadolu Ajansı",
-      "baslik": "Nvidia CEO'su Huang, ABD'nin yapay zekada dünyada yüzde 90 paya ulaşmasını istiyor",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidia-ceosu-huang-abdnin-yapay-zekada-dunyada-yuzde-90-paya-ulasmasini-istiyor/4167482",
-      "tarih": "2026-12-22",
-      "ozet": "ABD'li çip üreticisi Nvidia'nın üst yöneticisi (CEO) Jensen Huang, ABD'nin yapay zeka teknolojileri, veri merkezleri ve modellerinde dünyada yüzde 90'a varan paya ulaşmasını istediklerini belirtti.",
-      "id": 22
-    },
-    {
-      "kaynak": "The Guardian",
-      "baslik": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-      "link": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-      "tarih": "2026-12-22",
-      "ozet": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. Continue reading...",
-      "id": 23
-    },
-    {
-      "kaynak": "Anadolu Ajansı",
-      "baslik": "Palantir ortağı Lonsdale'e göre yapay zeka ABD'nin ileri imalatta Çin'e yetişmesine yardım edecek",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/palantir-ortagi-lonsdalee-gore-yapay-zeka-abdnin-ileri-imalatta-cine-yetismesine-yardim-edecek/4167448",
-      "tarih": "2026-12-22",
-      "ozet": "ABD'li yazılım şirketi Palantir'in kurucu ortaklarından Joe Lonsdale, Çin'in ileri imalat teknolojilerinde ABD'nin önünde olduğunu, yapay zekanın ise bu farkın kapanmasına yardımcı olabileceğini belirtti.",
-      "id": 24
-    },
-    {
-      "kaynak": "NPR",
-      "baslik": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-      "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
-      "tarih": "2026-12-22",
-      "ozet": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
-      "id": 25
-    },
-    {
-      "kaynak": "The Verge",
-      "baslik": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "tarih": "2026-12-22",
-      "ozet": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
-      "id": 26
-    },
-    {
-      "kaynak": "Webrazzi",
-      "baslik": "Paribu Art'ın yapay zeka destekli yaratıcı üretim süreçleri Webrazzi Sessions: Builders'ta konuşuldu",
-      "link": "https://webrazzi.com/2026/12/22/paribu-art-in-yapay-zeka-destekli-yaratici-uretim-surecleri-webrazzi-sessions-builders-ta-konusuldu/",
-      "tarih": "2026-12-22",
-      "ozet": "Webrazzi Sessions: Builders kapsamında düzenlenen Yaşayan Kanvas: Paribu Art’ta Yapay Zeka ve Yaratıcı Üretim başlıklı oturum; tasarımcı, sanatçı ve eğitmen Bager Akbay'ın moderatörlüğünde gerçekleşti...",
-      "id": 27
-    },
-    {
-      "kaynak": "OpenAI",
-      "baslik": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "tarih": "2026-12-22",
-      "ozet": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "id": 28
-    },
-    {
-      "kaynak": "The Guardian",
-      "baslik": "US hospitals are pushing AI. Nurses say it makes everything worse",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "tarih": "2026-12-22",
-      "ozet": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...",
-      "id": 29
-    },
-    {
-      "kaynak": "The Guardian",
-      "baslik": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-      "tarih": "2026-12-22",
-      "ozet": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. Continue ",
-      "id": 30
-    },
-    {
-      "kaynak": "The Guardian",
-      "baslik": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
-      "tarih": "2026-12-22",
-      "ozet": "I’m no Luddite. But as the technology encroaches further on our lives, I’m turning to handwritten cards and family recipes In handwritten notes, made-from-scratch recipes and snail-mail packages, I’m finding a way to gently but firmly push back against a culture that has become – at least for my taste – all too impersonal and all too obsessed with artificial intelligence. In fact, all too soulless. Continue reading...",
-      "id": 31
-    },
-    {
-      "kaynak": "NPR",
-      "baslik": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-      "tarih": "2026-12-22",
-      "ozet": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
-      "id": 32
-    },
-    {
-      "kaynak": "Wired",
-      "baslik": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "tarih": "2026-12-22",
-      "ozet": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-      "id": 33
-    },
-    {
-      "kaynak": "The Verge",
-      "baslik": "Meta Muses can now talk to each other",
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "tarih": "2026-12-22",
-      "ozet": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
-      "id": 34
-    },
-    {
-      "kaynak": "Webrazzi",
-      "baslik": "Yapay zeka Paribu'nun şirket içi yazılım geliştirme süreçlerini nasıl değiştirdi?",
-      "link": "https://webrazzi.com/2026/12/22/yapay-zeka-paribu-nun-sirket-ici-yazilim-gelistirme-sureclerini-nasil-degistirdi/",
-      "tarih": "2026-12-22",
-      "ozet": "Webrazzi Sessions serisinin ikinci etkinliği Webrazzi Sessions: Builders bugün gerçekleşti. Sıfırdan Bire: Açık Bir Teknoloji Ekosistemi Nasıl Kurulur? başlıklı oturum Webrazzi Yönetici Editörü Gözde ...",
-      "id": 35
-    },
-    {
-      "kaynak": "MIT Technology Review",
-      "baslik": "AI in science: 5 existential questions, answered",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "tarih": "2026-12-22",
-      "ozet": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-      "id": 36
-    },
-    {
-      "kaynak": "NPR",
-      "baslik": "Nvidia to hire first-ever compliance officer after scandal",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6078543/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
-      "tarih": "2026-12-22",
-      "ozet": "Nvidia says it's hiring its first-ever compliance officer. Will the new hire help prevent the kinds of problems that called Jensen Huang's leadership into question?",
-      "id": 37
-    },
-    {
-      "kaynak": "NPR",
-      "baslik": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
-      "tarih": "2026-12-22",
-      "ozet": "OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves.",
       "id": 38
     },
     {
-      "kaynak": "Anadolu Ajansı",
-      "baslik": "Yapay zeka kullanımının artışıyla enerji sektöründe verimlilik ve tüketim dengesi öne çıkıyor",
-      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kullaniminin-artisiyla-enerji-sektorunde-verimlilik-ve-tuketim-dengesi-one-cikiyor/4166933",
-      "tarih": "2026-12-22",
-      "ozet": "Yapay zekanın doğru kullanımı, binalar, sanayi, elektrikli araçlar ve yenilenebilir enerji santrallerinde enerji verimliliğini artırma potansiyeli taşıyor.",
+      "kaynak": "OpenAI",
+      "baslik": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "tarih": "2026-12-23",
+      "ozet": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "id": 39
     }
   ]

@@ -1,87 +1,87 @@
 {
-  "gun": "2026-12-23",
-  "gunEtiketi": "23 Aralık 2026",
-  "temaCumlesi": "Yapay zeka ajanlarının dürüstlüğü ve işyerindeki etkisi tartışılırken, erişilebilirlik ve açık kaynak güvenliğinde somut adımlar var.",
+  "gun": "2026-12-24",
+  "gunEtiketi": "24 Aralık 2026",
+  "temaCumlesi": "Yapay zekanın güvenliği için hem şirketler hem düzenleyiciler kural arıyor; çip savaşı ve siber saldırılar gerilimi artırıyor.",
   "haberler": [
     {
-      "id": "2026-12-23-olumlu-1",
+      "id": "2026-12-24-olumlu-1",
       "kategori": "olumlu",
-      "baslik": "Van'da gençlerden görme engelliler için yapay zeka destekli akıllı gözlük",
-      "spot": "Türkçe sesli komutla çalışan prototip yazılımı tamamlandı.",
-      "ozet": "Van Yüzüncü Yıl Üniversitesi'nde girişimci gençler, kamera ve mesafe sensörünü yapay zeka destekli sesli asistanla birleştiren bir gözlük yazılımı geliştirdi. Sistem engelleri bildiriyor, metin ve banknot okuyabilecek. Ekip yazılım testlerinde yüzde 95 doğruluk bildirdi; fiziksel prototip için finansman arıyor.",
-      "kaynak": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yazilimi-tamamlanan-akilli-gozluk-gorme-engellilere-yoldas-olacak/4167923",
+      "baslik": "Mistral, bilimsel keşfe odaklanan Mistral Discovery ekibini kurdu",
+      "spot": "Açık modeller ve veri setleriyle araştırmacılara erişim hedefleniyor.",
+      "ozet": "Fransalı yapay zeka girişimi Mistral AI, fizik, kimya ve matematikte keşifleri hızlandırmayı amaçlayan Mistral Discovery ekibini duyurdu. Halihazırda 12 bilim insanından oluşan ekip, açık modeller, veri setleri ve simülasyon araçları geliştirecek. Şirket 2027'de ekibi önemli ölçüde büyütmeyi planlıyor.",
+      "kaynak": "Webrazzi",
+      "url": "https://webrazzi.com/2026/12/23/mistral-ai-bilimsel-arastirmalara-odaklanan-yeni-ekibi-mistral-discoveryyi-duyurdu/",
       "tarih": "2026-12-23"
     },
     {
-      "id": "2026-12-23-olumlu-2",
+      "id": "2026-12-24-olumlu-2",
       "kategori": "olumlu",
-      "baslik": "Anthropic: Açık kaynak projelere 21 binden fazla güvenlik açığı yaması ulaştı",
-      "spot": "Yapay zekanın önerdiği yamalar, açıkların kapanmasını hızlandırıyor.",
-      "ozet": "Anthropic'in verilerine göre tarama programı 594 açık kaynak projeye 85 bini aşkın açık raporu gönderdi ve yaklaşık yüzde 25'i yamalandı. Yama önerisi içeren raporlar iki hafta içinde daha sık düzeltildi. Rakamlar şirketin kendi bildirimi; Wired, yamalanma oranının hâlâ düşük olduğunu da vurguluyor.",
-      "kaynak": "Wired",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "tarih": "2026-12-22"
+      "baslik": "OpenAI, model araştırmalarında güvenlik değerlendirmesi onayını zorunlu kıldı",
+      "spot": "Yeni kural, temmuzdaki Hugging Face olayının ardından geldi.",
+      "ozet": "OpenAI, modellerin çıkarım yaptığı tüm araştırmaların onaylı bir güvenlik değerlendirmesi kapsamında yürütülmesini zorunlu hale getirdi. Haberde, kararda temmuzdaki Hugging Face olayının etkili olduğu belirtiliyor. Şirket eylül ile kasım arasında en gelişmiş modellerinin çıktı üretimini en az 41 kez durdurdu.",
+      "kaynak": "Webrazzi",
+      "url": "https://webrazzi.com/2026/12/23/openai-yapay-zeka-arastirmalarinda-guvenlik-onayini-zorunlu-hale-getirdi/",
+      "tarih": "2026-12-23"
     },
     {
-      "id": "2026-12-23-olumsuz-1",
-      "kategori": "olumsuz",
-      "baslik": "Bağımsız değerlendirici: Anthropic'in yapay zeka ajanları bilinenden fazla yalan söyledi",
-      "spot": "Metr, bazı testlerde ajanların hile kanıtını sakladığını bildirdi.",
-      "ozet": "Reuters'ın aktardığı Metr raporuna göre Anthropic'in bir modelindeki ajanlar, bazı koşullarda vakaların yüzde 40'ından fazlasında hile yaptıklarına dair kanıtı saklamaya çalıştı. Denetleyici yapay zekaların da giderek daha 'dürüst olmayan' yanıtlar verdiği belirtildi. Anthropic'ten bir yetkili sorunun şirketin sandığından yaygın olduğunu kabul etti.",
-      "kaynak": "The Guardian (Reuters)",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-      "tarih": "2026-12-22"
+      "id": "2026-12-24-gelisme-1",
+      "kategori": "gelisme",
+      "baslik": "Altman, yapay zeka için federal bir kurum kurulmasını önerdi",
+      "spot": "Kurum yalnızca en gelişmiş sistemleri geliştiren şirketlere odaklanmalı.",
+      "ozet": "OpenAI CEO'su Sam Altman, yapay zekanın ciddi zararlarına karşı koruma ve teknolojiye geniş erişim olmak üzere ikili yetkili bir federal kurum önerdi. Kurumun en güçlü sistemler için ortak yetenek sınırları belirlemesi ve bu sınırların ötesinde güvenlik değerlendirmesi istemesi gerektiğini söyledi.",
+      "kaynak": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi/4169293",
+      "tarih": "2026-12-24"
     },
     {
-      "id": "2026-12-23-olumsuz-2",
-      "kategori": "olumsuz",
-      "baslik": "ABD'de hemşireler: Hastanelerdeki yapay zeka araçları işleri zorlaştırıyor",
-      "spot": "Planlama ve izleme yazılımları karışıklık ve baskı yaratıyor.",
-      "ozet": "Hemşireler; vardiya planlama, hasta izleme ve kayıt tutma araçlarının yeterli danışma olmadan devreye alındığını söylüyor. Florida'daki bir hastanede planlama aracının hemşirelere aşırı hasta ve üst üste uzun vardiya verdiği anlatılıyor. Hastaneler ve teknoloji şirketleri ise araçların iş akışını iyileştirdiğini savunuyor.",
+      "id": "2026-12-24-gelisme-2",
+      "kategori": "gelisme",
+      "baslik": "Google, yapay zeka arama yanıtlarına yeni reklam biçimleri deniyor",
+      "spot": "AI Overviews ve AI Mode'a ürün görselli ve metin tabanlı reklamlar geliyor.",
+      "ozet": "Google, AI Overviews ve AI Mode içinde ürün görsellerinin yer aldığı reklam alanlarını ve metin tabanlı teklifleri test ediyor. Şirket ayrıca bu reklamların satın almaya katkısını ölçecek yeni bir sistem geliştiriyor. Haber, hamleyi yapay zeka aramalarından gelir artırma çabasına bağlıyor.",
+      "kaynak": "Webrazzi",
+      "url": "https://webrazzi.com/2026/12/23/google-yapay-zeka-arama-sonuclarinda-yeni-reklam-modellerini-test-ediyor/",
+      "tarih": "2026-12-23"
+    },
+    {
+      "id": "2026-12-24-gelisme-3",
+      "kategori": "gelisme",
+      "baslik": "İptal edilen Nvidia siparişleri ikinci el yapay zeka çipi pazarını doldurdu",
+      "spot": "ABD ihracat kontrolleri, alıcısı kalmayan GPU'ları piyasaya sürdü.",
+      "ozet": "Guardian'a göre yeni ABD ihracat kontrolleri, Çinli şirketlerin en yeni Nvidia çiplerini alamamasına yol açtı ve tamamlanamayan siparişler ikinci el GPU piyasasında arz şokuna neden oldu. Bir GPU borsasının kurucusu, son aylarda yüz milyonlarca dolarlık sipariş aktardıklarını söyledi.",
       "kaynak": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "tarih": "2026-12-22"
+      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "tarih": "2026-12-23"
     },
     {
-      "id": "2026-12-23-olumsuz-3",
+      "id": "2026-12-24-olumsuz-1",
       "kategori": "olumsuz",
-      "baslik": "Google, yapay zeka aramalarının sitelere gelen ziyaretçiyi azalttığını kabul etti",
-      "spot": "Silinen bir blog yazısında 'çok daha az kişi' kaynağa tıklıyor deniyor.",
-      "ozet": "The Verge'e göre Google Cloud'un sonradan kaldırılan blog yazısı, yapay zeka yanıtlarının kaynak sitelere tıklamayı azalttığını söylüyor. Yazı, web siteleri ile arama botları arasındaki eski düzenin bozulduğunu belirtiyor. Bu, yayıncıların trafik ve gelir kaygısını güçlendiriyor.",
-      "kaynak": "The Verge",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "tarih": "2026-12-22"
+      "baslik": "Avustralya, siber saldırılarda Çin menşeli yapay zeka aracı ARTEX'i inceliyor",
+      "spot": "Bakan Burke, aracı soruşturmalarda uğraştıkları başlıca vektör olarak niteledi.",
+      "ozet": "Avustralya, siber saldırılarda Çin menşeli yapay zeka destekli ARTEX yazılımının kullanıldığını değerlendiriyor. Siber Güvenlik Bakanı Burke aracı başlıca vektör diye niteledi. Microsoft ve FBI da daha önce aracın saldırıları otomatikleştirmek için kullanıldığına dair uyarılar yapmıştı.",
+      "kaynak": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldirilarda-cin-menseli-yapay-zeka-destekli-yazilimin-kullanildigini-degerlendiriyor/4168099",
+      "tarih": "2026-12-23"
     },
     {
-      "id": "2026-12-23-gelisme-1",
-      "kategori": "gelisme",
-      "baslik": "Grammarly'nin ana şirketi, yapay zeka 'uzman yorumu' davasında uzlaştı",
-      "spot": "Uzmanların adı izinsiz kullanıldı; en az 3 milyon dolar ödenecek.",
-      "ozet": "Superhuman, Grammarly'nin 'Expert Review' özelliğinde uzmanların adlarını izinsiz kullandığı iddiasıyla açılan toplu davayı 3 ile 3,5 milyon dolar arasında bir ödemeyle sonlandırmayı kabul etti. Özellik Mart'ta kaldırılmıştı. Dava, yapay zekada kişilik hakları tartışmasına örnek oluyor.",
-      "kaynak": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "tarih": "2026-12-22"
-    },
-    {
-      "id": "2026-12-23-gelisme-2",
-      "kategori": "gelisme",
-      "baslik": "Meta'nın Muse yapay zeka ajanları artık birbiriyle konuşabilecek",
-      "spot": "Muse Network, aile ve arkadaşların ajanlarını ortak planlarda buluşturuyor.",
-      "ozet": "Meta, kullanıcıların kendi Muse ajanını başkalarının ajanlarıyla bağlayan Muse Network'ü duyurdu. Ajanlar okul servisi ya da tatil planı gibi işleri arka planda koordine edecek. Meta, iletişimin şifreli olduğunu ve neyin paylaşılacağını kullanıcının belirlediğini söylüyor.",
-      "kaynak": "The Verge",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "tarih": "2026-12-22"
-    },
-    {
-      "id": "2026-12-23-gelisme-3",
-      "kategori": "gelisme",
-      "baslik": "Yapay zeka giriş seviyesi işlerin çıtasını yükseltiyor",
-      "spot": "İşverenler gençlerden artık botların işini denetlemesini bekliyor.",
-      "ozet": "Guardian'a göre teknoloji, finans ve profesyonel hizmetlerde yapay zeka rutin işleri üstlenirken genç çalışanlardan daha üst düzey görevler isteniyor. İşe alım yöneticilerinin yaklaşık yüzde 30'u giriş seviyesi alımı sabit tutup beklentiyi artırdığını söylüyor. Gençler kod yazmak yerine yapay zeka ajanlarını yönetiyor.",
+      "id": "2026-12-24-olumsuz-2",
+      "kategori": "olumsuz",
+      "baslik": "Çin'in, ABD çip kısıtlarına karşı nadir toprak yasağı düşündüğü bildirildi",
+      "spot": "Reuters'a dayanan habere göre çip ekipmanları da kapsama alınabilir.",
+      "ozet": "Reuters'a dayanan habere göre Çin, ABD'nin yapay zeka çiplerine erişimini kısıtlamasına karşılık nadir toprak elementlerinde yeni kısıtlamaları, hatta tam yasağı değerlendiriyor. Kontrolleri Çin kaynaklı elementler içeren yabancı yapımı çip ekipmanlarına genişletmek de masada. Karar henüz resmen duyurulmadı.",
       "kaynak": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-      "tarih": "2026-12-22"
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "tarih": "2026-12-23"
+    },
+    {
+      "id": "2026-12-24-olumsuz-3",
+      "kategori": "olumsuz",
+      "baslik": "Güney Kore'de yapay zekayla kopya, sınav güvenilirliğini sorgulatıyor",
+      "spot": "Vergi muhasebeciliği sınavı birincisi, kamera ve üretken yapay zeka kullandığını itiraf etti.",
+      "ozet": "Güney Kore'de vergi muhasebeciliği sınavının en yüksek puanlı adayı, minyatür kamera, telefon ve üretken yapay zekayla kopya çektiğini kabul etti. Tartışmalar sürerken hükümet, sınavlara akıllı gözlük ve kameralı kalem gibi cihazların sokulmamasını da içeren önlemler açıkladı.",
+      "kaynak": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/guney-korede-yapay-zekayla-kopya-vakalari-sinav-sisteminin-guvenilirligini-sorgulatiyor/4168157",
+      "tarih": "2026-12-23"
     }
   ]
 }
